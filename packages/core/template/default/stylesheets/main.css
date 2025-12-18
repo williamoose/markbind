@@ -79,6 +79,12 @@ mark {
     z-index: 999;
 }
 
+.navbar-form {
+    display: flex;
+    flex-direction: row;
+    gap: 12px;
+}
+
 .site-nav-top {
     margin: 0.8rem 0;
     padding: 0 12px 12px;
@@ -132,4 +138,48 @@ mark {
     #page-nav {
         display: none;
     }
+}
+
+/* Dark mode base */
+body.dark-mode {
+    background-color: #1a1a1a;
+    color: #e0e0e0;
+}
+
+body.dark-mode a {
+    color: #1d98b6;
+}
+
+body.dark-mode header,
+body.dark-mode footer {
+    background-color: #1a1a1a;
+    color: #e0e0e0;
+}
+
+body.dark-mode #site-nav,
+body.dark-mode #page-nav {
+    background-color: #1a1a1a;
+    border-color: #333;
+}
+
+body.dark-mode .navbar,
+body.dark-mode .navbar .nav-link {
+    color: #e0e0e0;
+}
+
+body.dark-mode #site-nav a.active,
+body.dark-mode #site-nav a.current,
+body.dark-mode #site-nav a:hover {
+    color: #e0e0e0 !important;
+}
+
+
+body.dark-mode #page-nav .active {
+    color: #e0e0e0 !important;    
+    font-weight: bold;    
+}
+
+body.dark-mode #site-nav .dropdown-header,
+body.dark-mode #site-nav .site-nav-group > span {
+    color: #3fbad6 !important;
 }
