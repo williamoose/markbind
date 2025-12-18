@@ -183,7 +183,7 @@ export default {
         margin: 0;
         padding: 0 24px;
         flex-flow: row wrap;
-        gap: 2px;
+        gap: 5px;
     }
 
     .search-bar {
@@ -191,8 +191,6 @@ export default {
         flex-direction: column;
         justify-content: center;
         align-items: center;
-        margin: 0;
-        padding: 5px;
     }
 
     .row {
@@ -209,6 +207,8 @@ export default {
         border-radius: 8px;
         padding: 20px;
         margin: 10px 0;
+        display: flex;
+        flex-direction: column;
     }
 
     .container {
