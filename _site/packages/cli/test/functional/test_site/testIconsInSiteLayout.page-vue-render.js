@@ -1,0 +1,4 @@
+
+    const renderFn = new Function("const { createElementVNode: _createElementVNode, createTextVNode: _createTextVNode, Fragment: _Fragment, openBlock: _openBlock, createElementBlock: _createElementBlock } = Vue\n\nconst _hoisted_1 = /*#__PURE__*/_createElementVNode(\"p\", null, [\n  /*#__PURE__*/_createElementVNode(\"strong\", null, \"There are one glyphicon icon and one font-awesome icon in the site layout of this page.\")\n], -1 /* HOISTED */)\nconst _hoisted_2 = /*#__PURE__*/_createElementVNode(\"p\", null, [\n  /*#__PURE__*/_createElementVNode(\"strong\", null, \"Open up console. Only glyphicon and font-awesome stylesheets should be loaded!\")\n], -1 /* HOISTED */)\n\nreturn function render(_ctx, _cache) {\n  return (_openBlock(), _createElementBlock(_Fragment, null, [\n    _hoisted_1,\n    _createTextVNode(),\n    _hoisted_2\n  ], 64 /* STABLE_FRAGMENT */))\n}");
+    var render = renderFn();
+  

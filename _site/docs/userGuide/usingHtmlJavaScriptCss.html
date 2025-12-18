@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="generator" content="MarkBind 6.0.3">
+    <meta name="viewport" content="width=device-width, initial-scale=1"><title>User Guide: Using HTML, JavaScript, CSS</title> <link rel="stylesheet" href="/markbind/css/bootstrap.min.css"> <link rel="stylesheet" href="/markbind/fontawesome/css/all.min.css"><link rel="stylesheet" href="/markbind/css/codeblock-dark.min.css"><link rel="stylesheet" href="/markbind/css/markbind.min.css"><link rel="stylesheet" href="/plugins/markbind-plugin-anchors/markbind-plugin-anchors.css"><link rel="stylesheet" href="/plugins/markbind-plugin-tree/markbind-plugin-tree.css"></head>
+<script>
+  const baseUrl = ''
+</script>
+<body >
+<div id="app"><!--[--><p><span id="title" class="d-none">Using HTML, JavaScript, CSS</span></p> <span id="link" class="d-none"><span><a href="/docs/userGuide/usingHtmlJavaScriptCss.html"><em>User Guide → Using HTML, JavaScript, CSS</em></a></span></span> <h1 id="using-html-javascript-css">Using HTML, JavaScript, CSS<a class="fa fa-anchor" href="#using-html-javascript-css" onclick="event.stopPropagation()"></a></h1> <div id="overview" class="lead"><p><strong>A MarkBind source file can contain a mixture of HTML, JavaScript, and CSS</strong> as a normal web page would.</p></div> <h2 id="markdown-in-html">Markdown in HTML<a class="fa fa-anchor" href="#markdown-in-html" onclick="event.stopPropagation()"></a></h2> <p><mark>Text within HTML tags are considered plain text unless the text is preceded by a blank line,</mark> in which case the text is parsed as Markdown text.</p> <div class="indented"><p><span class="large"><span class="badge rounded-pill bg-secondary" style="padding-bottom:4px;margin-right:5px;">Example</span></span> Here is an example of how text within an HTML tag is parsed as Markdown when preceded by a blank line.</p> <div><p><span class="dimmed">CODE:</span></p> <div class="indented"><pre><code class="hljs html"><span><span class="hljs-tag">&lt;<span class="hljs-name">div</span>&gt;</span>
+</span><span>Without preceding blank line: Apples **Bananas** Cherries
+</span><span><span class="hljs-tag">&lt;/<span class="hljs-name">div</span>&gt;</span>
+</span><span>
+</span><span><span class="hljs-tag">&lt;<span class="hljs-name">div</span>&gt;</span>
+</span><span>
+</span><span>With preceding blank line: Apples **Bananas** Cherries
+</span><span><span class="hljs-tag">&lt;/<span class="hljs-name">div</span>&gt;</span>
+</span></code></pre></div> <p><span class="dimmed">OUTPUT:</span></p> <div class="indented"><div class="alert box-container alert-default" style="background-color:white;border-color:white;border-left:5px solid grey;" data-v-19514615><!--Icon and vertical divider for seamless header box--><!----><div class="header-and-body" data-v-19514615><!-- Header wrapper, not rendered if there is no header attribute --><!----><!-- Body wrapper --><div class="box-body-wrapper" data-v-19514615><!-- icon on the left, not shown if there is a header --><!----><!-- Icon -- content divider for seamless boxes without the header attribute --><!----><!-- Content wrapper --><div class="contents" style="" data-v-19514615><!--[--><div>
+Without preceding blank line: Apples **Bananas** Cherries
+</div> <div><p>With preceding blank line: Apples <strong>Bananas</strong> Cherries</p></div><!--]--></div><!-- dismiss button on the right, not shown if there is a header --><!----></div></div></div></div></div></div> <p>Alternatively, you can use <code class="hljs inline no-lang">&lt;markdown&gt;</code> (for <em>block</em> Markdown elements such as headings) or <code class="hljs inline no-lang">&lt;md&gt;</code> (for <em>inline</em> Markdown elements such as bold/italic text) tags to indicate the text should be treated as Markdown.</p> <div class="indented"><p><span class="large"><span class="badge rounded-pill bg-secondary" style="padding-bottom:4px;margin-right:5px;">Example</span></span> Here is an example of how text within an HTML tag can be treated as Markdown using <code class="hljs inline no-lang">&lt;markdown&gt;</code>/<code class="hljs inline no-lang">&lt;md&gt;</code> tags.</p> <div><p><span class="dimmed">CODE:</span></p> <div class="indented"><pre><code class="hljs html"><span><span class="hljs-tag">&lt;<span class="hljs-name">div</span>&gt;</span>
+</span><span><span class="hljs-tag">&lt;<span class="hljs-name">md</span>&gt;</span>Apples **Bananas** Cherries<span class="hljs-tag">&lt;/<span class="hljs-name">md</span>&gt;</span>
+</span><span><span class="hljs-tag">&lt;/<span class="hljs-name">div</span>&gt;</span>
+</span><span>
+</span><span><span class="hljs-tag">&lt;<span class="hljs-name">div</span>&gt;</span>
+</span><span><span class="hljs-tag">&lt;<span class="hljs-name">markdown</span>&gt;</span>##### Apples **Bananas** Cherries<span class="hljs-tag">&lt;/<span class="hljs-name">markdown</span>&gt;</span>
+</span><span><span class="hljs-tag">&lt;/<span class="hljs-name">div</span>&gt;</span>
+</span></code></pre></div> <p><span class="dimmed">OUTPUT:</span></p> <div class="indented"><div class="alert box-container alert-default" style="background-color:white;border-color:white;border-left:5px solid grey;" data-v-19514615><!--Icon and vertical divider for seamless header box--><!----><div class="header-and-body" data-v-19514615><!-- Header wrapper, not rendered if there is no header attribute --><!----><!-- Body wrapper --><div class="box-body-wrapper" data-v-19514615><!-- icon on the left, not shown if there is a header --><!----><!-- Icon -- content divider for seamless boxes without the header attribute --><!----><!-- Content wrapper --><div class="contents" style="" data-v-19514615><!--[--><div><span>Apples <strong>Bananas</strong> Cherries</span></div> <div><div><h5 id="apples-bananas-cherries">Apples <strong>Bananas</strong> Cherries<a class="fa fa-anchor" href="#apples-bananas-cherries" onclick="event.stopPropagation()"></a></h5></div></div><!--]--></div><!-- dismiss button on the right, not shown if there is a header --><!----></div></div></div></div></div></div> <h2 id="javascript-libraries">JavaScript libraries<a class="fa fa-anchor" href="#javascript-libraries" onclick="event.stopPropagation()"></a></h2> <p>External JavaScript libraries can be included in MarkBind to add a wide range of features and functionalities. One such use case is to add a charting library for data visualization.</p> <h3 id="charts">Charts<a class="fa fa-anchor" href="#charts" onclick="event.stopPropagation()"></a></h3> <p>Popular chart libraries such as <a href="https://www.chartjs.org/">Chart.js</a> and <a href="https://echarts.apache.org">Apache ECharts</a> can be used in MarkBind to create beautiful charts, similar to how they are used in any HTML web page. The details of how to use these libraries are beyond the scope of this section, but you can find more information on their websites. In general, you will perform these 3 steps:</p> <ol><li>Import the library via a CDN or locally.</li> <li>Specify a target HTML element to render the chart.</li> <li>Initialize the chart with the data and options.</li></ol> <div class="alert box-container alert-warning" style="" data-v-19514615><!--Icon and vertical divider for seamless header box--><!----><div class="header-and-body" data-v-19514615><!-- Header wrapper, not rendered if there is no header attribute --><!----><!-- Body wrapper --><div class="box-body-wrapper" data-v-19514615><!-- icon on the left, not shown if there is a header --><div class="icon-wrapper" style="" data-v-19514615><!--[--><i class="fas fa-exclamation" data-v-19514615></i><!--]--></div><!-- Icon -- content divider for seamless boxes without the header attribute --><!----><!-- Content wrapper --><div class="contents" style="" data-v-19514615><!--[--><p>As mentioned in the <a href="#markdown-in-html">above section</a>, you <strong>should not</strong> leave any blank lines within HTML elements to prevent MarkBind from parsing the contents as Markdown instead of code/text.</p><!--]--></div><!-- dismiss button on the right, not shown if there is a header --><!----></div></div></div> <p><span class="large"><span class="badge rounded-pill bg-secondary" style="padding-bottom:4px;margin-right:5px;">Example</span></span> Here is an example of how to use Chart.js to create a pie chart.</p> <div><p><span class="dimmed">CODE:</span></p> <div class="indented"><pre><code class="hljs HTML"><span><span class="hljs-tag">&lt;<span class="hljs-name">script</span> <span class="hljs-attr">src</span>=<span class="hljs-string">&quot;https://cdnjs.cloudflare.com/ajax/libs/Chart.js/3.7.1/chart.min.js&quot;</span>&gt;</span><span class="hljs-tag">&lt;/<span class="hljs-name">script</span>&gt;</span>
+</span><span><span class="hljs-tag">&lt;<span class="hljs-name">div</span> <span class="hljs-attr">style</span>=<span class="hljs-string">&quot;width:400px;height:400px;&quot;</span>&gt;</span>
+</span><span>  <span class="hljs-tag">&lt;<span class="hljs-name">canvas</span> <span class="hljs-attr">id</span>=<span class="hljs-string">&quot;myChart&quot;</span>&gt;</span><span class="hljs-tag">&lt;/<span class="hljs-name">canvas</span>&gt;</span>
+</span><span><span class="hljs-tag">&lt;/<span class="hljs-name">div</span>&gt;</span>
+</span><span><span class="hljs-tag">&lt;<span class="hljs-name">script</span>&gt;</span><span class="javascript"></span>
+</span><span><span class="javascript"><span class="hljs-comment">// Get the 2d context of the canvas (of where we want to draw the chart)</span></span>
+</span><span><span class="javascript"><span class="hljs-keyword">const</span> ctx = <span class="hljs-built_in">document</span>.getElementById(<span class="hljs-string">&#39;myChart&#39;</span>).getContext(<span class="hljs-string">&#39;2d&#39;</span>);</span>
+</span><span><span class="javascript"><span class="hljs-comment">// Instantiate the Chart class with the data for the pie chart</span></span>
+</span><span><span class="javascript"><span class="hljs-keyword">const</span> myChart = <span class="hljs-keyword">new</span> Chart(ctx, {</span>
+</span><span><span class="javascript">    <span class="hljs-attr">type</span>: <span class="hljs-string">&#39;pie&#39;</span>,</span>
+</span><span><span class="javascript">    <span class="hljs-attr">data</span>: {</span>
+</span><span><span class="javascript">        <span class="hljs-attr">labels</span>: [<span class="hljs-string">&#39;Red&#39;</span>, <span class="hljs-string">&#39;Blue&#39;</span>, <span class="hljs-string">&#39;Yellow&#39;</span>],</span>
+</span><span><span class="javascript">        <span class="hljs-attr">datasets</span>: [{</span>
+</span><span><span class="javascript">            <span class="hljs-attr">label</span>: <span class="hljs-string">&#39;# of Votes&#39;</span>,</span>
+</span><span><span class="javascript">            <span class="hljs-attr">data</span>: [<span class="hljs-number">12</span>, <span class="hljs-number">19</span>, <span class="hljs-number">3</span>],</span>
+</span><span><span class="javascript">            <span class="hljs-attr">backgroundColor</span>: [</span>
+</span><span><span class="javascript">              <span class="hljs-string">&#39;rgb(255, 99, 132)&#39;</span>,</span>
+</span><span><span class="javascript">              <span class="hljs-string">&#39;rgb(54, 162, 235)&#39;</span>,</span>
+</span><span><span class="javascript">              <span class="hljs-string">&#39;rgb(255, 205, 86)&#39;</span></span>
+</span><span><span class="javascript">            ]</span>
+</span><span><span class="javascript">        }]</span>
+</span><span><span class="javascript">    }</span>
+</span><span><span class="javascript">});</span>
+</span><span><span class="javascript"></span><span class="hljs-tag">&lt;/<span class="hljs-name">script</span>&gt;</span>
+</span></code></pre></div> <p><span class="dimmed">OUTPUT:</span></p> <div class="indented"><div class="alert box-container alert-default" style="background-color:white;border-color:white;border-left:5px solid grey;" data-v-19514615><!--Icon and vertical divider for seamless header box--><!----><div class="header-and-body" data-v-19514615><!-- Header wrapper, not rendered if there is no header attribute --><!----><!-- Body wrapper --><div class="box-body-wrapper" data-v-19514615><!-- icon on the left, not shown if there is a header --><!----><!-- Icon -- content divider for seamless boxes without the header attribute --><!----><!-- Content wrapper --><div class="contents" style="" data-v-19514615><!--[--><div style="width:400px;height:400px;"><canvas id="myChart"></canvas></div><!--]--></div><!-- dismiss button on the right, not shown if there is a header --><!----></div></div></div></div></div> <p><span class="large"><span class="badge rounded-pill bg-secondary" style="padding-bottom:4px;margin-right:5px;">Example</span></span> Here is an example of how to use Apache ECharts to create a bar chart.</p> <div><p><span class="dimmed">CODE:</span></p> <div class="indented"><pre><code class="hljs HTML"><span><span class="hljs-tag">&lt;<span class="hljs-name">script</span> <span class="hljs-attr">src</span>=<span class="hljs-string">&quot;https://cdn.jsdelivr.net/npm/echarts@5.3.2/dist/echarts.js&quot;</span>&gt;</span><span class="hljs-tag">&lt;/<span class="hljs-name">script</span>&gt;</span>
+</span><span><span class="hljs-tag">&lt;<span class="hljs-name">div</span> <span class="hljs-attr">id</span>=<span class="hljs-string">&quot;echart&quot;</span> <span class="hljs-attr">style</span>=<span class="hljs-string">&quot;width:400px;height:400px;&quot;</span>&gt;</span><span class="hljs-tag">&lt;/<span class="hljs-name">div</span>&gt;</span>
+</span><span><span class="hljs-tag">&lt;<span class="hljs-name">script</span> <span class="hljs-attr">type</span>=<span class="hljs-string">&quot;text/javascript&quot;</span>&gt;</span><span class="javascript"></span>
+</span><span><span class="javascript">  <span class="hljs-comment">// Initialize the echarts instance based on the prepared DOM</span></span>
+</span><span><span class="javascript">  <span class="hljs-keyword">var</span> eChart = echarts.init(<span class="hljs-built_in">document</span>.getElementById(<span class="hljs-string">&#39;echart&#39;</span>));</span>
+</span><span><span class="javascript">  <span class="hljs-comment">// Specify the configuration items and data for the chart</span></span>
+</span><span><span class="javascript">  <span class="hljs-keyword">var</span> option = {</span>
+</span><span><span class="javascript">    <span class="hljs-attr">title</span>: {</span>
+</span><span><span class="javascript">      <span class="hljs-attr">text</span>: <span class="hljs-string">&#39;ECharts Getting Started&#39;</span></span>
+</span><span><span class="javascript">    },</span>
+</span><span><span class="javascript">    <span class="hljs-attr">xAxis</span>: {</span>
+</span><span><span class="javascript">      <span class="hljs-attr">data</span>: [<span class="hljs-string">&#39;Shirts&#39;</span>, <span class="hljs-string">&#39;Cardigans&#39;</span>, <span class="hljs-string">&#39;Chiffons&#39;</span>]</span>
+</span><span><span class="javascript">    },</span>
+</span><span><span class="javascript">    <span class="hljs-attr">tooltip</span>: {},</span>
+</span><span><span class="javascript">    <span class="hljs-attr">yAxis</span>: {},</span>
+</span><span><span class="javascript">    <span class="hljs-attr">series</span>: [</span>
+</span><span><span class="javascript">      {</span>
+</span><span><span class="javascript">        <span class="hljs-attr">name</span>: <span class="hljs-string">&#39;sales&#39;</span>,</span>
+</span><span><span class="javascript">        <span class="hljs-attr">type</span>: <span class="hljs-string">&#39;bar&#39;</span>,</span>
+</span><span><span class="javascript">        <span class="hljs-attr">data</span>: [<span class="hljs-number">5</span>, <span class="hljs-number">20</span>, <span class="hljs-number">36</span>]</span>
+</span><span><span class="javascript">      }</span>
+</span><span><span class="javascript">    ]</span>
+</span><span><span class="javascript">  };</span>
+</span><span><span class="javascript">  <span class="hljs-comment">// Display the chart using the configuration items and data just specified.</span></span>
+</span><span><span class="javascript">  eChart.setOption(option);</span>
+</span><span><span class="javascript"></span><span class="hljs-tag">&lt;/<span class="hljs-name">script</span>&gt;</span>
+</span></code></pre></div> <p><span class="dimmed">OUTPUT:</span></p> <div class="indented"><div class="alert box-container alert-default" style="background-color:white;border-color:white;border-left:5px solid grey;" data-v-19514615><!--Icon and vertical divider for seamless header box--><!----><div class="header-and-body" data-v-19514615><!-- Header wrapper, not rendered if there is no header attribute --><!----><!-- Body wrapper --><div class="box-body-wrapper" data-v-19514615><!-- icon on the left, not shown if there is a header --><!----><!-- Icon -- content divider for seamless boxes without the header attribute --><!----><!-- Content wrapper --><div class="contents" style="" data-v-19514615><!--[--><div id="echart" style="width:400px;height:400px;"></div><!--]--></div><!-- dismiss button on the right, not shown if there is a header --><!----></div></div></div></div></div> <div class="clearfix"><p><span class="float-start"><a class="btn btn-light" href="/docs/userGuide/components/advanced.html"><span><span aria-hidden="true" class="far fa-arrow-alt-circle-left"></span> <span>Advanced Component Usage</span></span></a></span></p> <p><span class="float-end"><a class="btn btn-light" href="/docs/userGuide/tweakingThePageStructure.html"><span><span>Tweaking the Page Structure</span> <span aria-hidden="true" class="far fa-arrow-alt-circle-right"></span></span></a></span></p></div> <br><!--]--></div>
+</body><script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/3.7.1/chart.min.js"></script>
+<script>
+// Get the 2d context of the canvas (of where we want to draw the chart)
+const ctx = document.getElementById('myChart').getContext('2d');
+// Instantiate the Chart class with the data for the pie chart
+const myChart = new Chart(ctx, {
+    type: 'pie',
+    data: {
+        labels: ['Red', 'Blue', 'Yellow'],
+        datasets: [{
+            label: '# of Votes',
+            data: [12, 19, 3],
+            backgroundColor: [
+              'rgb(255, 99, 132)',
+              'rgb(54, 162, 235)',
+              'rgb(255, 205, 86)'
+            ]
+        }]
+    }
+});
+</script>
+<script src="https://cdn.jsdelivr.net/npm/echarts@5.3.2/dist/echarts.js"></script>
+<script type="text/javascript">
+  // Initialize the echarts instance based on the prepared DOM
+  var eChart = echarts.init(document.getElementById('echart'));
+  // Specify the configuration items and data for the chart
+  var option = {
+    title: {
+      text: 'ECharts Getting Started'
+    },
+    xAxis: {
+      data: ['Shirts', 'Cardigans', 'Chiffons']
+    },
+    tooltip: {},
+    yAxis: {},
+    series: [
+      {
+        name: 'sales',
+        type: 'bar',
+        data: [5, 20, 36]
+      }
+    ]
+  };
+  // Display the chart using the configuration items and data just specified.
+  eChart.setOption(option);
+</script><script src="/markbind/js/bootstrap-utility.min.js"></script>
+<script src="/markbind/js/polyfill.min.js"></script>
+<script src="/markbind/js/vue.global.prod.min.js"></script>
+<script src="/markbind/js/markbind.min.js"></script>
+<script src="usingHtmlJavaScriptCss.page-vue-render.js"></script>
+<script>
+  MarkBind.setupWithSearch()
+</script>
+</html>

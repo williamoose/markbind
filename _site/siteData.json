@@ -1,0 +1,4490 @@
+{
+  "enableSearch": true,
+  "pages": [
+    {
+      "src": "404.md",
+      "title": "Page not found",
+      "headings": {},
+      "headingKeywords": {}
+    },
+    {
+      "src": "CODE_OF_CONDUCT.md",
+      "headings": {
+        "contributor-covenant-code-of-conduct": "Contributor Covenant Code of Conduct",
+        "our-pledge": "Our Pledge",
+        "our-standards": "Our Standards",
+        "our-responsibilities": "Our Responsibilities",
+        "scope": "Scope",
+        "enforcement": "Enforcement",
+        "attribution": "Attribution"
+      },
+      "headingKeywords": {}
+    },
+    {
+      "src": "README.md",
+      "headings": {
+        "quickstart": "Quickstart",
+        "documentation": "Documentation",
+        "want-to-help": "Want to help?",
+        "contributors": "Contributors ✨"
+      },
+      "headingKeywords": {}
+    },
+    {
+      "src": "contents/topic1.md",
+      "title": "Topic 1",
+      "headings": {
+        "topic-1": "Topic 1"
+      },
+      "headingKeywords": {}
+    },
+    {
+      "src": "contents/topic2.md",
+      "headings": {},
+      "headingKeywords": {}
+    },
+    {
+      "src": "contents/topic3a.md",
+      "headings": {},
+      "headingKeywords": {}
+    },
+    {
+      "src": "contents/topic3b.md",
+      "headings": {},
+      "headingKeywords": {}
+    },
+    {
+      "src": "docs/404.md",
+      "headings": {},
+      "headingKeywords": {}
+    },
+    {
+      "src": "docs/_markbind/boilerplates/codeAndOutput.md",
+      "headings": {},
+      "headingKeywords": {}
+    },
+    {
+      "src": "docs/_markbind/boilerplates/codeAndOutputCode.md",
+      "headings": {},
+      "headingKeywords": {}
+    },
+    {
+      "src": "docs/_markbind/boilerplates/codeAndOutputSeparate.md",
+      "headings": {},
+      "headingKeywords": {}
+    },
+    {
+      "src": "docs/_markbind/boilerplates/codeHorizontal.md",
+      "headings": {},
+      "headingKeywords": {}
+    },
+    {
+      "src": "docs/_markbind/boilerplates/outputBox.md",
+      "headings": {},
+      "headingKeywords": {}
+    },
+    {
+      "src": "docs/_markbind/boilerplates/screenshot.md",
+      "headings": {},
+      "headingKeywords": {}
+    },
+    {
+      "src": "docs/_markbind/boilerplates/tip.md",
+      "headings": {},
+      "headingKeywords": {}
+    },
+    {
+      "src": "docs/_markbind/layouts/404.md",
+      "headings": {},
+      "headingKeywords": {}
+    },
+    {
+      "src": "docs/_markbind/layouts/default.md",
+      "headings": {},
+      "headingKeywords": {}
+    },
+    {
+      "src": "docs/_markbind/layouts/devGuide.md",
+      "headings": {},
+      "headingKeywords": {}
+    },
+    {
+      "src": "docs/_markbind/layouts/footers/footer.md",
+      "headings": {},
+      "headingKeywords": {}
+    },
+    {
+      "src": "docs/_markbind/layouts/headers/header.md",
+      "headings": {},
+      "headingKeywords": {}
+    },
+    {
+      "src": "docs/_markbind/layouts/userGuide.md",
+      "headings": {},
+      "headingKeywords": {}
+    },
+    {
+      "src": "docs/_markbind/variables.md",
+      "headings": {},
+      "headingKeywords": {}
+    },
+    {
+      "src": "docs/about.md",
+      "headings": {},
+      "headingKeywords": {}
+    },
+    {
+      "src": "docs/devGuide/bootcamp/contributeToDocs.md",
+      "headings": {},
+      "headingKeywords": {}
+    },
+    {
+      "src": "docs/devGuide/bootcamp/exploreMarkBind.md",
+      "headings": {},
+      "headingKeywords": {}
+    },
+    {
+      "src": "docs/devGuide/bootcamp/fixABug.md",
+      "headings": {},
+      "headingKeywords": {}
+    },
+    {
+      "src": "docs/devGuide/bootcamp/implementAFeature.md",
+      "headings": {},
+      "headingKeywords": {}
+    },
+    {
+      "src": "docs/devGuide/bootcamp/intro.md",
+      "headings": {},
+      "headingKeywords": {}
+    },
+    {
+      "src": "docs/devGuide/design/architecture.md",
+      "headings": {},
+      "headingKeywords": {}
+    },
+    {
+      "src": "docs/devGuide/design/projectStructure.md",
+      "headings": {},
+      "headingKeywords": {}
+    },
+    {
+      "src": "docs/devGuide/design/serverSideRendering.md",
+      "headings": {},
+      "headingKeywords": {}
+    },
+    {
+      "src": "docs/devGuide/design/vueIntegration.md",
+      "headings": {},
+      "headingKeywords": {}
+    },
+    {
+      "src": "docs/devGuide/devGuide.md",
+      "headings": {},
+      "headingKeywords": {}
+    },
+    {
+      "src": "docs/devGuide/development/migratingNodeJs.md",
+      "headings": {},
+      "headingKeywords": {}
+    },
+    {
+      "src": "docs/devGuide/development/migratingToTypeScript.md",
+      "headings": {},
+      "headingKeywords": {}
+    },
+    {
+      "src": "docs/devGuide/development/settingUp.md",
+      "headings": {},
+      "headingKeywords": {}
+    },
+    {
+      "src": "docs/devGuide/development/workflow.md",
+      "headings": {},
+      "headingKeywords": {}
+    },
+    {
+      "src": "docs/devGuide/development/writingComponents.md",
+      "headings": {},
+      "headingKeywords": {}
+    },
+    {
+      "src": "docs/devGuide/development/writingPlugins.md",
+      "headings": {},
+      "headingKeywords": {}
+    },
+    {
+      "src": "docs/devGuide/githubActions/markbindAction.md",
+      "headings": {},
+      "headingKeywords": {}
+    },
+    {
+      "src": "docs/devGuide/githubActions/markbindReusableWorkflows.md",
+      "headings": {},
+      "headingKeywords": {}
+    },
+    {
+      "src": "docs/devGuide/githubActions/overview.md",
+      "headings": {},
+      "headingKeywords": {}
+    },
+    {
+      "src": "docs/devGuide/githubActions/workflowSecurity.md",
+      "headings": {},
+      "headingKeywords": {}
+    },
+    {
+      "src": "docs/devGuide/index.md",
+      "headings": {},
+      "headingKeywords": {}
+    },
+    {
+      "src": "docs/devGuide/projectManagement.md",
+      "headings": {},
+      "headingKeywords": {}
+    },
+    {
+      "src": "docs/devGuide/styleGuides.md",
+      "headings": {},
+      "headingKeywords": {}
+    },
+    {
+      "src": "docs/index.md",
+      "headings": {},
+      "headingKeywords": {}
+    },
+    {
+      "src": "docs/pages/primitiveDataTypes.md",
+      "headings": {},
+      "headingKeywords": {}
+    },
+    {
+      "src": "docs/showcase.md",
+      "headings": {},
+      "headingKeywords": {}
+    },
+    {
+      "src": "docs/userGuide/addingNavigationButtons.md",
+      "headings": {},
+      "headingKeywords": {}
+    },
+    {
+      "src": "docs/userGuide/addingPages.md",
+      "headings": {},
+      "headingKeywords": {}
+    },
+    {
+      "src": "docs/userGuide/authoringContents.md",
+      "headings": {},
+      "headingKeywords": {}
+    },
+    {
+      "src": "docs/userGuide/cliCommands.md",
+      "headings": {},
+      "headingKeywords": {}
+    },
+    {
+      "src": "docs/userGuide/components/advanced.md",
+      "headings": {},
+      "headingKeywords": {}
+    },
+    {
+      "src": "docs/userGuide/components/imagesAndDiagrams.md",
+      "headings": {},
+      "headingKeywords": {}
+    },
+    {
+      "src": "docs/userGuide/components/navigation.md",
+      "headings": {},
+      "headingKeywords": {}
+    },
+    {
+      "src": "docs/userGuide/components/others.md",
+      "headings": {},
+      "headingKeywords": {}
+    },
+    {
+      "src": "docs/userGuide/components/popups.md",
+      "headings": {},
+      "headingKeywords": {}
+    },
+    {
+      "src": "docs/userGuide/components/presentation.md",
+      "headings": {},
+      "headingKeywords": {}
+    },
+    {
+      "src": "docs/userGuide/deployingTheSite.md",
+      "headings": {},
+      "headingKeywords": {}
+    },
+    {
+      "src": "docs/userGuide/formattingContents.md",
+      "headings": {},
+      "headingKeywords": {}
+    },
+    {
+      "src": "docs/userGuide/gettingStarted.md",
+      "headings": {},
+      "headingKeywords": {}
+    },
+    {
+      "src": "docs/userGuide/gitignoreFile.md",
+      "headings": {},
+      "headingKeywords": {}
+    },
+    {
+      "src": "docs/userGuide/glossary.md",
+      "headings": {},
+      "headingKeywords": {}
+    },
+    {
+      "src": "docs/userGuide/index.md",
+      "headings": {},
+      "headingKeywords": {}
+    },
+    {
+      "src": "docs/userGuide/makingTheSiteSearchable.md",
+      "headings": {},
+      "headingKeywords": {}
+    },
+    {
+      "src": "docs/userGuide/markBindInTheProjectWorkflow.md",
+      "headings": {},
+      "headingKeywords": {}
+    },
+    {
+      "src": "docs/userGuide/markBindSyntaxOverview.md",
+      "headings": {},
+      "headingKeywords": {}
+    },
+    {
+      "src": "docs/userGuide/pages/locales.md",
+      "headings": {},
+      "headingKeywords": {}
+    },
+    {
+      "src": "docs/userGuide/pages/timeZones.md",
+      "headings": {},
+      "headingKeywords": {}
+    },
+    {
+      "src": "docs/userGuide/plugins/algolia.md",
+      "headings": {},
+      "headingKeywords": {}
+    },
+    {
+      "src": "docs/userGuide/plugins/codeBlockCopyButtons.md",
+      "headings": {},
+      "headingKeywords": {}
+    },
+    {
+      "src": "docs/userGuide/plugins/codeBlockWrapButtons.md",
+      "headings": {},
+      "headingKeywords": {}
+    },
+    {
+      "src": "docs/userGuide/plugins/dataTable.md",
+      "headings": {},
+      "headingKeywords": {}
+    },
+    {
+      "src": "docs/userGuide/plugins/disqus.md",
+      "headings": {},
+      "headingKeywords": {}
+    },
+    {
+      "src": "docs/userGuide/plugins/googleAnalytics.md",
+      "headings": {},
+      "headingKeywords": {}
+    },
+    {
+      "src": "docs/userGuide/plugins/mathDelimiters.md",
+      "headings": {},
+      "headingKeywords": {}
+    },
+    {
+      "src": "docs/userGuide/plugins/mermaid.md",
+      "headings": {},
+      "headingKeywords": {}
+    },
+    {
+      "src": "docs/userGuide/plugins/tags.md",
+      "headings": {},
+      "headingKeywords": {}
+    },
+    {
+      "src": "docs/userGuide/plugins/web3Form.md",
+      "headings": {
+        "plugin-web3forms": "Plugin: Web3Forms"
+      },
+      "headingKeywords": {}
+    },
+    {
+      "src": "docs/userGuide/readerFacingFeatures.md",
+      "title": "User Guide: Reader-Facing Features",
+      "headings": {
+        "reader-facing-features": "Reader-Facing Features"
+      },
+      "headingKeywords": {
+        "site-navigation-menus-2": [
+          "print page nav as table of content"
+        ]
+      }
+    },
+    {
+      "src": "docs/userGuide/redirectingToACustom404Page.md",
+      "title": "User Guide: Redirecting to a Custom 404 Page",
+      "headings": {
+        "redirecting-to-a-custom-404-page": "Redirecting to a Custom 404 Page"
+      },
+      "headingKeywords": {}
+    },
+    {
+      "src": "docs/userGuide/reusingContents.md",
+      "title": "User Guide: Reusing Contents",
+      "headings": {
+        "reusing-contents": "Reusing Contents",
+        "variables": "Variables",
+        "global-variables": "Global Variables",
+        "importing-variables-from-other-external-file-formats": "Importing variables from other external file formats",
+        "includes": "Includes",
+        "using-boilerplate-files": "Using Boilerplate Files",
+        "reusing-contents-across-sites": "Reusing Contents Across Sites",
+        "creating-content-variations": "Creating Content Variations"
+      },
+      "headingKeywords": {}
+    },
+    {
+      "src": "docs/userGuide/settingSiteProperties.md",
+      "title": "User Guide: Setting Site Properties",
+      "headings": {
+        "setting-site-properties": "Setting Site Properties"
+      },
+      "headingKeywords": {}
+    },
+    {
+      "src": "docs/userGuide/siteJsonFile.md",
+      "title": "site.json File",
+      "headings": {
+        "site-json-file": "site.json File"
+      },
+      "headingKeywords": {},
+      "frontmatterKeywords": "site.json"
+    },
+    {
+      "src": "docs/userGuide/syntax/annotations.md",
+      "headings": {
+        "annotations": "Annotations",
+        "content": "Content"
+      },
+      "headingKeywords": {}
+    },
+    {
+      "src": "docs/userGuide/syntax/attributes.md",
+      "headings": {
+        "classes-attributes-and-amp-identifiers": "Classes, Attributes &amp; Identifiers"
+      },
+      "headingKeywords": {}
+    },
+    {
+      "src": "docs/userGuide/syntax/badges.md",
+      "headings": {
+        "badges": "Badges"
+      },
+      "headingKeywords": {}
+    },
+    {
+      "src": "docs/userGuide/syntax/blockquotes.md",
+      "headings": {
+        "blockquotes": "Blockquotes"
+      },
+      "headingKeywords": {}
+    },
+    {
+      "src": "docs/userGuide/syntax/boxes.md",
+      "headings": {
+        "boxes": "Boxes"
+      },
+      "headingKeywords": {}
+    },
+    {
+      "src": "docs/userGuide/syntax/breadcrumbs.md",
+      "headings": {
+        "breadcrumbs": "Breadcrumbs"
+      },
+      "headingKeywords": {}
+    },
+    {
+      "src": "docs/userGuide/syntax/cardstacks.md",
+      "headings": {
+        "card-stack": "Card Stack"
+      },
+      "headingKeywords": {}
+    },
+    {
+      "src": "docs/userGuide/syntax/code.md",
+      "headings": {
+        "code": "Code"
+      },
+      "headingKeywords": {}
+    },
+    {
+      "src": "docs/userGuide/syntax/dates.md",
+      "headings": {
+        "dates": "Dates",
+        "using-variables": "Using variables",
+        "advanced-formatting": "Advanced Formatting"
+      },
+      "headingKeywords": {}
+    },
+    {
+      "src": "docs/userGuide/syntax/diagrams.md",
+      "headings": {
+        "diagrams": "Diagrams",
+        "plantuml-diagrams": "PlantUML Diagrams",
+        "mermaid-diagrams": "Mermaid Diagrams"
+      },
+      "headingKeywords": {}
+    },
+    {
+      "src": "docs/userGuide/syntax/dropdowns.md",
+      "headings": {
+        "dropdowns": "Dropdowns"
+      },
+      "headingKeywords": {}
+    },
+    {
+      "src": "docs/userGuide/syntax/embeds.md",
+      "headings": {
+        "embeds": "Embeds"
+      },
+      "headingKeywords": {}
+    },
+    {
+      "src": "docs/userGuide/syntax/emoji.md",
+      "headings": {
+        "emoji": "Emoji"
+      },
+      "headingKeywords": {}
+    },
+    {
+      "src": "docs/userGuide/syntax/extra/quiz.md",
+      "headings": {},
+      "headingKeywords": {}
+    },
+    {
+      "src": "docs/userGuide/syntax/extra/triggers.md",
+      "headings": {},
+      "headingKeywords": {}
+    },
+    {
+      "src": "docs/userGuide/syntax/footnotes.md",
+      "headings": {
+        "footnotes": "Footnotes"
+      },
+      "headingKeywords": {}
+    },
+    {
+      "src": "docs/userGuide/syntax/frontmatter.md",
+      "headings": {
+        "frontmatter": "Frontmatter"
+      },
+      "headingKeywords": {}
+    },
+    {
+      "src": "docs/userGuide/syntax/headings.md",
+      "headings": {
+        "headings": "Headings",
+        "heading-level-3": "Heading level 3"
+      },
+      "headingKeywords": {}
+    },
+    {
+      "src": "docs/userGuide/syntax/horizontalrules.md",
+      "headings": {
+        "horizontal-rules": "Horizontal Rules",
+        "different-types-of-horizontal-rules": "Different Types Of Horizontal Rules"
+      },
+      "headingKeywords": {}
+    },
+    {
+      "src": "docs/userGuide/syntax/icons.md",
+      "headings": {
+        "icons": "Icons"
+      },
+      "headingKeywords": {}
+    },
+    {
+      "src": "docs/userGuide/syntax/images.md",
+      "headings": {
+        "images": "Images"
+      },
+      "headingKeywords": {}
+    },
+    {
+      "src": "docs/userGuide/syntax/includes.md",
+      "headings": {
+        "includes": "Includes",
+        "using-boilerplate-files": "Using Boilerplate Files"
+      },
+      "headingKeywords": {}
+    },
+    {
+      "src": "docs/userGuide/syntax/indexing.md",
+      "headings": {
+        "including-or-excluding-headings": "Including or Excluding Headings"
+      },
+      "headingKeywords": {}
+    },
+    {
+      "src": "docs/userGuide/syntax/keywords.md",
+      "headings": {
+        "keywords": "Keywords"
+      },
+      "headingKeywords": {
+        "keywords": [
+          "regress",
+          "regression testing",
+          "regressions"
+        ]
+      }
+    },
+    {
+      "src": "docs/userGuide/syntax/lineBreaks.md",
+      "headings": {
+        "line-breaks": "Line Breaks"
+      },
+      "headingKeywords": {}
+    },
+    {
+      "src": "docs/userGuide/syntax/links.md",
+      "headings": {
+        "links": "Links"
+      },
+      "headingKeywords": {}
+    },
+    {
+      "src": "docs/userGuide/syntax/lists.md",
+      "headings": {
+        "lists": "Lists"
+      },
+      "headingKeywords": {}
+    },
+    {
+      "src": "docs/userGuide/syntax/mathformulae.md",
+      "headings": {
+        "math-formulae": "Math Formulae"
+      },
+      "headingKeywords": {}
+    },
+    {
+      "src": "docs/userGuide/syntax/modals.md",
+      "headings": {
+        "modals": "Modals"
+      },
+      "headingKeywords": {}
+    },
+    {
+      "src": "docs/userGuide/syntax/navBars.md",
+      "headings": {
+        "navbars": "Navbars"
+      },
+      "headingKeywords": {}
+    },
+    {
+      "src": "docs/userGuide/syntax/pageNavigationMenus.md",
+      "headings": {
+        "page-navigation-menus": "Page Navigation Menus"
+      },
+      "headingKeywords": {
+        "page-navigation-menus": [
+          "print page nav as table of content"
+        ]
+      }
+    },
+    {
+      "src": "docs/userGuide/syntax/panels.md",
+      "headings": {
+        "panels": "Panels"
+      },
+      "headingKeywords": {}
+    },
+    {
+      "src": "docs/userGuide/syntax/paragraphs.md",
+      "headings": {
+        "paragraphs": "Paragraphs"
+      },
+      "headingKeywords": {}
+    },
+    {
+      "src": "docs/userGuide/syntax/pictures.md",
+      "headings": {
+        "pictures": "Pictures"
+      },
+      "headingKeywords": {}
+    },
+    {
+      "src": "docs/userGuide/syntax/popovers.md",
+      "headings": {
+        "popovers": "Popovers"
+      },
+      "headingKeywords": {}
+    },
+    {
+      "src": "docs/userGuide/syntax/questions.md",
+      "headings": {
+        "questions-and-quizzes": "Questions and Quizzes"
+      },
+      "headingKeywords": {}
+    },
+    {
+      "src": "docs/userGuide/syntax/scrollTopButton.md",
+      "headings": {
+        "scroll-to-top-button": "Scroll To Top Button"
+      },
+      "headingKeywords": {}
+    },
+    {
+      "src": "docs/userGuide/syntax/searchBars.md",
+      "headings": {
+        "search-bars": "Search Bars"
+      },
+      "headingKeywords": {}
+    },
+    {
+      "src": "docs/userGuide/syntax/siteNavigationMenus.md",
+      "headings": {
+        "site-navigation-menus": "Site Navigation Menus"
+      },
+      "headingKeywords": {}
+    },
+    {
+      "src": "docs/userGuide/syntax/tables.md",
+      "headings": {
+        "tables": "Tables"
+      },
+      "headingKeywords": {}
+    },
+    {
+      "src": "docs/userGuide/syntax/tabs.md",
+      "headings": {
+        "tabs": "Tabs"
+      },
+      "headingKeywords": {}
+    },
+    {
+      "src": "docs/userGuide/syntax/tags.md",
+      "headings": {
+        "plugin-tags": "Plugin: Tags"
+      },
+      "headingKeywords": {}
+    },
+    {
+      "src": "docs/userGuide/syntax/textStyles.md",
+      "headings": {
+        "text-styles": "Text Styles"
+      },
+      "headingKeywords": {}
+    },
+    {
+      "src": "docs/userGuide/syntax/thumbnails.md",
+      "headings": {
+        "thumbnails": "Thumbnails"
+      },
+      "headingKeywords": {}
+    },
+    {
+      "src": "docs/userGuide/syntax/tooltips.md",
+      "headings": {
+        "tooltips": "Tooltips"
+      },
+      "headingKeywords": {}
+    },
+    {
+      "src": "docs/userGuide/syntax/tree.md",
+      "headings": {
+        "tree": "Tree"
+      },
+      "headingKeywords": {}
+    },
+    {
+      "src": "docs/userGuide/syntax/variables.md",
+      "headings": {
+        "variables": "Variables",
+        "global-variables": "Global Variables",
+        "importing-variables-from-other-external-file-formats": "Importing variables from other external file formats"
+      },
+      "headingKeywords": {}
+    },
+    {
+      "src": "docs/userGuide/syntaxReference.md",
+      "title": "User Guide: Syntax Reference",
+      "headings": {
+        "syntax-reference": "Syntax Reference"
+      },
+      "headingKeywords": {
+        "keywords": [
+          "regress",
+          "regression testing",
+          "regressions"
+        ],
+        "page-navigation-menus": [
+          "print page nav as table of content"
+        ]
+      }
+    },
+    {
+      "src": "docs/userGuide/templates.md",
+      "title": "User Guide: Templates",
+      "headings": {
+        "templates": "Templates",
+        "supported-templates": "Supported Templates"
+      },
+      "headingKeywords": {}
+    },
+    {
+      "src": "docs/userGuide/themes.md",
+      "title": "User Guide: Themes",
+      "headings": {
+        "applying-themes": "Applying Themes"
+      },
+      "headingKeywords": {}
+    },
+    {
+      "src": "docs/userGuide/tipsAndTricks.md",
+      "title": "User Guide: Tips & Tricks",
+      "headings": {
+        "tips-and-amp-tricks": "Tips &amp; Tricks"
+      },
+      "headingKeywords": {}
+    },
+    {
+      "src": "docs/userGuide/troubleshooting.md",
+      "title": "User Guide: Troubleshooting",
+      "headings": {
+        "troubleshooting": "Troubleshooting"
+      },
+      "headingKeywords": {}
+    },
+    {
+      "src": "docs/userGuide/tweakingThePageStructure.md",
+      "title": "User Guide: Tweaking the Page Structure",
+      "headings": {
+        "tweaking-the-page-structure": "Tweaking the Page Structure",
+        "frontmatter": "Frontmatter",
+        "layouts": "Layouts",
+        "inserting-content-into-the-head": "Inserting content into the &lt;head&gt;",
+        "inserting-scripts-after-the-body-tag": "Inserting scripts after the &lt;body&gt; tag",
+        "sticking-the-header-to-the-top": "Sticking the header to the top",
+        "constructing-a-site-navigation-menu-easily": "Constructing a site navigation menu easily",
+        "constructing-a-page-navigation-menu": "Constructing a page navigation menu",
+        "plugin-tags": "Plugin: Tags"
+      },
+      "headingKeywords": {}
+    },
+    {
+      "src": "docs/userGuide/usingComponents.md",
+      "title": "User Guide: Using Components",
+      "headings": {
+        "using-components": "Using Components"
+      },
+      "headingKeywords": {}
+    },
+    {
+      "src": "docs/userGuide/usingHtmlJavaScriptCss.md",
+      "title": "User Guide: Using HTML, JavaScript, CSS",
+      "headings": {
+        "using-html-javascript-css": "Using HTML, JavaScript, CSS",
+        "markdown-in-html": "Markdown in HTML",
+        "javascript-libraries": "JavaScript libraries",
+        "charts": "Charts"
+      },
+      "headingKeywords": {}
+    },
+    {
+      "src": "docs/userGuide/usingPlugins.md",
+      "title": "User Guide: Using Plugins",
+      "headings": {
+        "using-plugins": "Using Plugins",
+        "managing-plugins": "Managing Plugins",
+        "using-built-in-plugins": "Using Built-in Plugins",
+        "plugin-algolia": "Plugin: Algolia",
+        "plugin-codeblockcopybuttons": "Plugin: codeBlockCopyButtons",
+        "plugin-codeblockwrapbuttons": "Plugin: codeBlockWrapButtons",
+        "plugin-tags": "Plugin: Tags",
+        "plugin-googleanalytics": "Plugin: GoogleAnalytics",
+        "plugin-disqus": "Plugin: Disqus",
+        "plugin-mathdelimiters": "Plugin: MathDelimiters",
+        "plugin-web3forms": "Plugin: Web3Forms",
+        "plugin-datatable": "Plugin: DataTable",
+        "plugin-mermaid": "Plugin: Mermaid",
+        "using-external-plugins": "Using External Plugins",
+        "adding-external-plugins": "Adding External Plugins",
+        "writing-plugins": "Writing Plugins"
+      },
+      "headingKeywords": {}
+    },
+    {
+      "src": "docs/userGuide/workingWithSites.md",
+      "title": "User Guide: Working with Sites",
+      "headings": {
+        "working-with-sites": "Working with Sites"
+      },
+      "headingKeywords": {}
+    },
+    {
+      "src": "index.md",
+      "title": "Home Page",
+      "headings": {
+        "what-just-happened": "What just happened?",
+        "navigating-this-site": "Navigating this site",
+        "guide-to-markbind": "Guide to MarkBind"
+      },
+      "headingKeywords": {}
+    },
+    {
+      "src": "packages/cli/README.md",
+      "headings": {
+        "markbind-command-line-interface": "MarkBind Command-Line Interface"
+      },
+      "headingKeywords": {}
+    },
+    {
+      "src": "packages/cli/node_modules/chalk/readme.md",
+      "headings": {
+        "highlights": "Highlights",
+        "install": "Install",
+        "usage": "Usage",
+        "api": "API",
+        "chalk-style-style-string-string": "chalk.&lt;style&gt;[.&lt;style&gt;...](string, [string...])",
+        "chalk-level": "chalk.level",
+        "chalk-supportscolor": "chalk.supportsColor",
+        "chalk-stderr-and-chalk-stderr-supportscolor": "chalk.stderr and chalk.stderr.supportsColor",
+        "styles": "Styles",
+        "modifiers": "Modifiers",
+        "colors": "Colors",
+        "background-colors": "Background colors",
+        "tagged-template-literal": "Tagged template literal",
+        "256-and-truecolor-color-support": "256 and Truecolor color support",
+        "windows": "Windows",
+        "origin-story": "Origin story",
+        "chalk-for-enterprise": "chalk for enterprise",
+        "related": "Related",
+        "maintainers": "Maintainers"
+      },
+      "headingKeywords": {}
+    },
+    {
+      "src": "packages/cli/test/functional/test_site/_markbind/boilerplates/boilerTest.md",
+      "headings": {},
+      "headingKeywords": {}
+    },
+    {
+      "src": "packages/cli/test/functional/test_site/_markbind/boilerplates/boilerTestPanel.md",
+      "headings": {
+        "boilerplate-test-for-panel-heading": "boilerplate test for panel heading"
+      },
+      "headingKeywords": {}
+    },
+    {
+      "src": "packages/cli/test/functional/test_site/_markbind/boilerplates/codeAndOutput.md",
+      "headings": {},
+      "headingKeywords": {}
+    },
+    {
+      "src": "packages/cli/test/functional/test_site/_markbind/boilerplates/folder/inside.md",
+      "headings": {
+        "path-within-the-boilerplate-folder-is-separately-specified": "Path within the boilerplate folder is separately specified"
+      },
+      "headingKeywords": {}
+    },
+    {
+      "src": "packages/cli/test/functional/test_site/_markbind/boilerplates/folder/panelBoilerplate.md",
+      "headings": {
+        "heading-in-panel-boilerplate": "heading in panel boilerplate"
+      },
+      "headingKeywords": {}
+    },
+    {
+      "src": "packages/cli/test/functional/test_site/_markbind/layouts/default.md",
+      "headings": {
+        "default-layout": "Default Layout",
+        "heading-in-footer-should-not-be-indexed": "Heading in footer should not be indexed"
+      },
+      "headingKeywords": {}
+    },
+    {
+      "src": "packages/cli/test/functional/test_site/_markbind/layouts/footers/footer.md",
+      "headings": {
+        "heading-in-footer-should-not-be-indexed": "Heading in footer should not be indexed"
+      },
+      "headingKeywords": {}
+    },
+    {
+      "src": "packages/cli/test/functional/test_site/_markbind/layouts/headers/header.md",
+      "headings": {},
+      "headingKeywords": {}
+    },
+    {
+      "src": "packages/cli/test/functional/test_site/_markbind/layouts/navigation/site-nav.md",
+      "headings": {},
+      "headingKeywords": {}
+    },
+    {
+      "src": "packages/cli/test/functional/test_site/_markbind/layouts/simpleLayoutWithIcons.md",
+      "headings": {},
+      "headingKeywords": {}
+    },
+    {
+      "src": "packages/cli/test/functional/test_site/_markbind/layouts/simpleLayoutWithoutIcons.md",
+      "headings": {},
+      "headingKeywords": {}
+    },
+    {
+      "src": "packages/cli/test/functional/test_site/_markbind/layouts/testLayout.md",
+      "headings": {
+        "test-layout": "Test Layout",
+        "heading-in-footer-should-not-be-indexed": "Heading in footer should not be indexed"
+      },
+      "headingKeywords": {}
+    },
+    {
+      "src": "packages/cli/test/functional/test_site/_markbind/variables.md",
+      "headings": {},
+      "headingKeywords": {}
+    },
+    {
+      "src": "packages/cli/test/functional/test_site/bugs/index.md",
+      "title": "Open Bugs",
+      "headings": {},
+      "headingKeywords": {}
+    },
+    {
+      "src": "packages/cli/test/functional/test_site/contentFragmentToInclude.md",
+      "headings": {},
+      "headingKeywords": {}
+    },
+    {
+      "src": "packages/cli/test/functional/test_site/index.md",
+      "title": "Hello World",
+      "headings": {
+        "panel-with-heading": "Panel with heading",
+        "panel-without-heading-with-keyword": "Panel without heading with keyword",
+        "panel-with-heading-with-keyword": "Panel with heading with keyword",
+        "panel-without-src-header": "Panel without src header",
+        "panel-with-normal-src-header": "Panel with normal src header",
+        "panel-with-src-from-a-page-segment-header": "Panel with src from a page segment header",
+        "boilerplate-referencing": "Boilerplate referencing",
+        "boilerplate-referencing-2": "Boilerplate referencing 2",
+        "referencing-specified-path-in-boilerplate": "Referencing specified path in boilerplate",
+        "outer-nested-panel": "Outer nested panel",
+        "outer-nested-panel-without-src": "Outer nested panel without src",
+        "panel-with-src-from-another-markbind-site-header": "Panel with src from another MarkBind site header",
+        "panel-with-src-from-another-markbind-site-header-2": "Panel with src from another MarkBind site header",
+        "unexpanded-panel-header": "Unexpanded panel header",
+        "keyword-should-be-tagged-to-this-heading-not-the-panel-heading": "Keyword should be tagged to this heading, not the panel heading",
+        "panel-normal-source-content-headings": "Panel normal source content headings",
+        "panel-source-segment-content-headings": "Panel source segment content headings",
+        "boilerplate-test-for-panel-heading": "boilerplate test for panel heading",
+        "heading-in-panel-boilerplate": "heading in panel boilerplate",
+        "nested-panel": "Nested Panel"
+      },
+      "headingKeywords": {
+        "heading-with-keyword-in-panel": [
+          "panel keyword"
+        ],
+        "panel-with-heading": [
+          "panel keyword"
+        ],
+        "keyword-should-be-tagged-to-this-heading-not-the-panel-heading": [
+          "panel keyword"
+        ],
+        "panel-with-heading-with-keyword": [
+          "panel keyword"
+        ]
+      }
+    },
+    {
+      "src": "packages/cli/test/functional/test_site/needsrenderedplugin.md",
+      "headings": {},
+      "headingKeywords": {}
+    },
+    {
+      "src": "packages/cli/test/functional/test_site/requirements/EstablishingRequirements.md",
+      "headings": {
+        "establishing-requirements": "Establishing Requirements"
+      },
+      "headingKeywords": {}
+    },
+    {
+      "src": "packages/cli/test/functional/test_site/requirements/NonFunctionalRequirements.md",
+      "headings": {},
+      "headingKeywords": {}
+    },
+    {
+      "src": "packages/cli/test/functional/test_site/requirements/SpecifyingRequirements.md",
+      "headings": {
+        "specifying-requirements": "Specifying requirements",
+        "textual-descriptions-unstructured-prose": "Textual descriptions (unstructured prose)",
+        "feature-list": "Feature list"
+      },
+      "headingKeywords": {}
+    },
+    {
+      "src": "packages/cli/test/functional/test_site/requirements/UserStories.md",
+      "headings": {},
+      "headingKeywords": {}
+    },
+    {
+      "src": "packages/cli/test/functional/test_site/requirements/nestedInclude.md",
+      "headings": {},
+      "headingKeywords": {}
+    },
+    {
+      "src": "packages/cli/test/functional/test_site/requirements/testBaseUrlInIncludeSrc.md",
+      "headings": {},
+      "headingKeywords": {}
+    },
+    {
+      "src": "packages/cli/test/functional/test_site/requirements/testModal.md",
+      "headings": {},
+      "headingKeywords": {}
+    },
+    {
+      "src": "packages/cli/test/functional/test_site/sub_site/_markbind/variables.md",
+      "headings": {},
+      "headingKeywords": {}
+    },
+    {
+      "src": "packages/cli/test/functional/test_site/sub_site/index.md",
+      "headings": {
+        "feature-list": "Feature list"
+      },
+      "headingKeywords": {}
+    },
+    {
+      "src": "packages/cli/test/functional/test_site/sub_site/nested_sub_site/_markbind/variables.md",
+      "headings": {},
+      "headingKeywords": {}
+    },
+    {
+      "src": "packages/cli/test/functional/test_site/sub_site/nested_sub_site/contents/testNestedSubsiteBaseUrl.md",
+      "headings": {},
+      "headingKeywords": {}
+    },
+    {
+      "src": "packages/cli/test/functional/test_site/sub_site/nested_sub_site/index.md",
+      "headings": {},
+      "headingKeywords": {}
+    },
+    {
+      "src": "packages/cli/test/functional/test_site/sub_site/nested_sub_site/testNunjucksPathResolving.md",
+      "headings": {},
+      "headingKeywords": {}
+    },
+    {
+      "src": "packages/cli/test/functional/test_site/sub_site/nested_sub_site/testNunjucksPathResolvingInclude.md",
+      "headings": {},
+      "headingKeywords": {}
+    },
+    {
+      "src": "packages/cli/test/functional/test_site/sub_site/testAnchorGenerationInclude.md",
+      "headings": {
+        "should-have-anchor-8": "should have anchor",
+        "should-have-anchor-9": "should have anchor",
+        "should-have-anchor-10": "should have anchor",
+        "included-file": "Included File",
+        "should-have-anchor": "should have anchor",
+        "should-have-anchor-2": "should have anchor",
+        "should-have-anchor-3": "should have anchor"
+      },
+      "headingKeywords": {}
+    },
+    {
+      "src": "packages/cli/test/functional/test_site/sub_site/testBaseUrlInIncludeSrcSubSite.md",
+      "headings": {},
+      "headingKeywords": {}
+    },
+    {
+      "src": "packages/cli/test/functional/test_site/sub_site/testNunjucksPathResolving.md",
+      "headings": {},
+      "headingKeywords": {}
+    },
+    {
+      "src": "packages/cli/test/functional/test_site/sub_site/testPlantUMLSubFolderInclude.md",
+      "headings": {},
+      "headingKeywords": {}
+    },
+    {
+      "src": "packages/cli/test/functional/test_site/sub_site/testReuseSubsite.md",
+      "headings": {},
+      "headingKeywords": {}
+    },
+    {
+      "src": "packages/cli/test/functional/test_site/sub_site/testSubsiteAndNestedSubsiteBaseUrl.md",
+      "headings": {},
+      "headingKeywords": {}
+    },
+    {
+      "src": "packages/cli/test/functional/test_site/testAltFrontMatterInvalidKeyValue.md",
+      "headings": {},
+      "headingKeywords": {}
+    },
+    {
+      "src": "packages/cli/test/functional/test_site/testAltFrontMatterParsing.md",
+      "title": "new title",
+      "headings": {},
+      "headingKeywords": {}
+    },
+    {
+      "src": "packages/cli/test/functional/test_site/testAnchorGeneration.md",
+      "title": "Anchor Generation Test",
+      "headings": {
+        "should-have-anchor-8": "should have anchor",
+        "should-have-anchor-9": "should have anchor",
+        "should-have-anchor-10": "should have anchor",
+        "should-have-anchor-21": "should have anchor",
+        "should-have-anchor-22": "should have anchor",
+        "should-have-anchor-23": "should have anchor",
+        "root-file": "Root file",
+        "should-have-anchor": "should have anchor",
+        "should-have-anchor-2": "should have anchor",
+        "should-have-anchor-3": "should have anchor",
+        "included-file": "Included File",
+        "should-have-anchor-14": "should have anchor",
+        "should-have-anchor-15": "should have anchor",
+        "should-have-anchor-16": "should have anchor"
+      },
+      "headingKeywords": {},
+      "frontmatterKeywords": "testFrontmatterKeywords"
+    },
+    {
+      "src": "packages/cli/test/functional/test_site/testAnnotate.md",
+      "headings": {
+        "content": "Content"
+      },
+      "headingKeywords": {}
+    },
+    {
+      "src": "packages/cli/test/functional/test_site/testAntiFOUCStyles.md",
+      "headings": {},
+      "headingKeywords": {}
+    },
+    {
+      "src": "packages/cli/test/functional/test_site/testBootstrapIconInPage.md",
+      "title": "Test optimize loading of icon stylesheets",
+      "headings": {},
+      "headingKeywords": {}
+    },
+    {
+      "src": "packages/cli/test/functional/test_site/testCenterText.md",
+      "headings": {
+        "center-text": "Center Text"
+      },
+      "headingKeywords": {}
+    },
+    {
+      "src": "packages/cli/test/functional/test_site/testCodeBlocks.md",
+      "headings": {},
+      "headingKeywords": {}
+    },
+    {
+      "src": "packages/cli/test/functional/test_site/testDates.md",
+      "headings": {
+        "dates": "Dates"
+      },
+      "headingKeywords": {}
+    },
+    {
+      "src": "packages/cli/test/functional/test_site/testEmptyAltFrontMatter.md",
+      "headings": {},
+      "headingKeywords": {}
+    },
+    {
+      "src": "packages/cli/test/functional/test_site/testEmptyFrontmatter.md",
+      "headings": {},
+      "headingKeywords": {}
+    },
+    {
+      "src": "packages/cli/test/functional/test_site/testExclude-fragment.md",
+      "headings": {},
+      "headingKeywords": {}
+    },
+    {
+      "src": "packages/cli/test/functional/test_site/testExternalScripts.md",
+      "headings": {},
+      "headingKeywords": {}
+    },
+    {
+      "src": "packages/cli/test/functional/test_site/testFontAwesomeInPage.md",
+      "title": "Test optimize loading of icon stylesheets",
+      "headings": {},
+      "headingKeywords": {}
+    },
+    {
+      "src": "packages/cli/test/functional/test_site/testFootnotes.md",
+      "headings": {},
+      "headingKeywords": {}
+    },
+    {
+      "src": "packages/cli/test/functional/test_site/testGlyphiconInPage.md",
+      "title": "Test optimize loading of icon stylesheets",
+      "headings": {},
+      "headingKeywords": {}
+    },
+    {
+      "src": "packages/cli/test/functional/test_site/testHashFootnotes.md",
+      "headings": {},
+      "headingKeywords": {}
+    },
+    {
+      "src": "packages/cli/test/functional/test_site/testHr.md",
+      "headings": {
+        "different-types-of-horizontal-rules": "Different types of horizontal rules"
+      },
+      "headingKeywords": {}
+    },
+    {
+      "src": "packages/cli/test/functional/test_site/testIconsInSiteLayout.md",
+      "title": "Test optimize loading of icon stylesheets",
+      "headings": {},
+      "headingKeywords": {}
+    },
+    {
+      "src": "packages/cli/test/functional/test_site/testImages.md",
+      "headings": {
+        "images": "Images",
+        "alt": "Alt",
+        "dimension": "Dimension",
+        "linkify": "Linkify"
+      },
+      "headingKeywords": {}
+    },
+    {
+      "src": "packages/cli/test/functional/test_site/testIncludeBoilerplate.md",
+      "headings": {
+        "hello": "hello"
+      },
+      "headingKeywords": {}
+    },
+    {
+      "src": "packages/cli/test/functional/test_site/testIncludeFileTags.md",
+      "headings": {},
+      "headingKeywords": {}
+    },
+    {
+      "src": "packages/cli/test/functional/test_site/testIncludeMultipleModals.md",
+      "headings": {},
+      "headingKeywords": {}
+    },
+    {
+      "src": "packages/cli/test/functional/test_site/testIncludePluginsRendered.md",
+      "headings": {},
+      "headingKeywords": {}
+    },
+    {
+      "src": "packages/cli/test/functional/test_site/testIncludeVariableLeak.md",
+      "headings": {},
+      "headingKeywords": {}
+    },
+    {
+      "src": "packages/cli/test/functional/test_site/testIncludeVariableLeakInner.md",
+      "headings": {},
+      "headingKeywords": {}
+    },
+    {
+      "src": "packages/cli/test/functional/test_site/testIncludeVariables.md",
+      "headings": {},
+      "headingKeywords": {}
+    },
+    {
+      "src": "packages/cli/test/functional/test_site/testIncludeVariablesIncludedFile.md",
+      "headings": {},
+      "headingKeywords": {}
+    },
+    {
+      "src": "packages/cli/test/functional/test_site/testIncludeVariablesInner.md",
+      "headings": {},
+      "headingKeywords": {}
+    },
+    {
+      "src": "packages/cli/test/functional/test_site/testKeyword.md",
+      "headings": {},
+      "headingKeywords": {}
+    },
+    {
+      "src": "packages/cli/test/functional/test_site/testKeywordHeading.md",
+      "headings": {
+        "included-heading": "Included Heading"
+      },
+      "headingKeywords": {}
+    },
+    {
+      "src": "packages/cli/test/functional/test_site/testLayouts.md",
+      "title": "Test Layouts",
+      "headings": {},
+      "headingKeywords": {}
+    },
+    {
+      "src": "packages/cli/test/functional/test_site/testLayoutsOverride.md",
+      "title": "Test Layouts",
+      "headings": {},
+      "headingKeywords": {}
+    },
+    {
+      "src": "packages/cli/test/functional/test_site/testLayoutsOverrideWithAltFrontmatter.md",
+      "title": "Test Layouts",
+      "headings": {},
+      "headingKeywords": {}
+    },
+    {
+      "src": "packages/cli/test/functional/test_site/testLayoutsWithAltFrontMatter.md",
+      "title": "Test Layouts",
+      "headings": {},
+      "headingKeywords": {}
+    },
+    {
+      "src": "packages/cli/test/functional/test_site/testLinks.md",
+      "headings": {
+        "autolinks": "Autolinks"
+      },
+      "headingKeywords": {}
+    },
+    {
+      "src": "packages/cli/test/functional/test_site/testList.md",
+      "headings": {},
+      "headingKeywords": {}
+    },
+    {
+      "src": "packages/cli/test/functional/test_site/testMaterialIconsInPage.md",
+      "title": "Test optimize loading of icon stylesheets",
+      "headings": {},
+      "headingKeywords": {}
+    },
+    {
+      "src": "packages/cli/test/functional/test_site/testMath.md",
+      "headings": {
+        "math-formulae": "Math Formulae",
+        "markbind-supports-typesetting-tex-math-equations": "Markbind supports typesetting TeX math equations",
+        "additional-delimiters-can-be-used-if-mathdelimiters-plugin-is-enabled": "Additional delimiters can be used if mathDelimiters plugin is enabled"
+      },
+      "headingKeywords": {}
+    },
+    {
+      "src": "packages/cli/test/functional/test_site/testMermaid.md",
+      "headings": {},
+      "headingKeywords": {}
+    },
+    {
+      "src": "packages/cli/test/functional/test_site/testMermaidInclude.md",
+      "headings": {},
+      "headingKeywords": {}
+    },
+    {
+      "src": "packages/cli/test/functional/test_site/testModal/DismissibleBox.md",
+      "headings": {},
+      "headingKeywords": {}
+    },
+    {
+      "src": "packages/cli/test/functional/test_site/testModals.md",
+      "headings": {},
+      "headingKeywords": {}
+    },
+    {
+      "src": "packages/cli/test/functional/test_site/testNunjucksPathResolving.md",
+      "headings": {},
+      "headingKeywords": {}
+    },
+    {
+      "src": "packages/cli/test/functional/test_site/testOcticonInPage.md",
+      "title": "Test optimize loading of icon stylesheets",
+      "headings": {},
+      "headingKeywords": {}
+    },
+    {
+      "src": "packages/cli/test/functional/test_site/testPageNav.md",
+      "title": "PageNav Test",
+      "headings": {},
+      "headingKeywords": {}
+    },
+    {
+      "src": "packages/cli/test/functional/test_site/testPageNavPrint.md",
+      "title": "PageNav Print Test",
+      "headings": {
+        "h1": "H1",
+        "h2": "H2"
+      },
+      "headingKeywords": {}
+    },
+    {
+      "src": "packages/cli/test/functional/test_site/testPageNavTarget.md",
+      "title": "PageNav Test",
+      "headings": {},
+      "headingKeywords": {}
+    },
+    {
+      "src": "packages/cli/test/functional/test_site/testPageNavWithOnlyTitle.md",
+      "headings": {},
+      "headingKeywords": {}
+    },
+    {
+      "src": "packages/cli/test/functional/test_site/testPageNavWithoutTitleAndNavHeadings.md",
+      "headings": {},
+      "headingKeywords": {}
+    },
+    {
+      "src": "packages/cli/test/functional/test_site/testPageVariablesInInclude.md",
+      "headings": {},
+      "headingKeywords": {}
+    },
+    {
+      "src": "packages/cli/test/functional/test_site/testPanelMarkdownParsing.md",
+      "headings": {},
+      "headingKeywords": {}
+    },
+    {
+      "src": "packages/cli/test/functional/test_site/testPanels.md",
+      "headings": {},
+      "headingKeywords": {}
+    },
+    {
+      "src": "packages/cli/test/functional/test_site/testPanels/NestedPanel.md",
+      "headings": {
+        "nested-panel": "Nested Panel"
+      },
+      "headingKeywords": {}
+    },
+    {
+      "src": "packages/cli/test/functional/test_site/testPanels/NormalPanelContent.md",
+      "headings": {
+        "normal-panel-content-heading": "Normal panel content heading"
+      },
+      "headingKeywords": {}
+    },
+    {
+      "src": "packages/cli/test/functional/test_site/testPanels/PanelNormalSource.md",
+      "headings": {
+        "panel-normal-source-content-headings": "Panel normal source content headings"
+      },
+      "headingKeywords": {}
+    },
+    {
+      "src": "packages/cli/test/functional/test_site/testPanels/PanelSourceContainsScript.md",
+      "headings": {
+        "h1-text": "\n\n\nh1 text\n"
+      },
+      "headingKeywords": {}
+    },
+    {
+      "src": "packages/cli/test/functional/test_site/testPanels/PanelSourceContainsSegment.md",
+      "headings": {
+        "panel-source-segment-content-headings": "Panel source segment content headings",
+        "this-heading-is-not-src-of-any-panel-so-it-should-not-be-in-the-search-data": "This heading is not src of any panel, so it should not be in the search data"
+      },
+      "headingKeywords": {}
+    },
+    {
+      "src": "packages/cli/test/functional/test_site/testPanelsClosingTransition.md",
+      "headings": {},
+      "headingKeywords": {}
+    },
+    {
+      "src": "packages/cli/test/functional/test_site/testPlantUML.md",
+      "headings": {},
+      "headingKeywords": {}
+    },
+    {
+      "src": "packages/cli/test/functional/test_site/testPopoverTrigger.md",
+      "headings": {},
+      "headingKeywords": {}
+    },
+    {
+      "src": "packages/cli/test/functional/test_site/testPopovers.md",
+      "headings": {
+        "nested-panel": "Nested Panel",
+        "normal-panel-content-heading": "Normal panel content heading",
+        "some-heading": "Some heading",
+        "some-heading-2": "Some heading"
+      },
+      "headingKeywords": {}
+    },
+    {
+      "src": "packages/cli/test/functional/test_site/testSingleAltFrontMatter.md",
+      "headings": {},
+      "headingKeywords": {}
+    },
+    {
+      "src": "packages/cli/test/functional/test_site/testSourceContainScript.md",
+      "headings": {
+        "panel-with-src-that-contains-css-and-script-header": "Panel with src that contains css and script header",
+        "h1-text": "\n\n\nh1 text\n"
+      },
+      "headingKeywords": {}
+    },
+    {
+      "src": "packages/cli/test/functional/test_site/testTags.md",
+      "headings": {},
+      "headingKeywords": {}
+    },
+    {
+      "src": "packages/cli/test/functional/test_site/testThumbnails.md",
+      "headings": {},
+      "headingKeywords": {}
+    },
+    {
+      "src": "packages/cli/test/functional/test_site/testTooltipSpacing.md",
+      "headings": {
+        "569-stray-space-after-tooltip": "569: Stray space after tooltip"
+      },
+      "headingKeywords": {}
+    },
+    {
+      "src": "packages/cli/test/functional/test_site/testTree.md",
+      "headings": {
+        "tree": "Tree",
+        "single-tree": "Single Tree",
+        "multiple-tree": "Multiple Tree",
+        "inline-markdown": "Inline Markdown"
+      },
+      "headingKeywords": {}
+    },
+    {
+      "src": "packages/cli/test/functional/test_site/testTrimInclude.md",
+      "headings": {},
+      "headingKeywords": {}
+    },
+    {
+      "src": "packages/cli/test/functional/test_site/testTrimIncludeFragment.md",
+      "headings": {},
+      "headingKeywords": {}
+    },
+    {
+      "src": "packages/cli/test/functional/test_site/testVariableContainsInclude.md",
+      "headings": {
+        "content-fragment": "content fragment"
+      },
+      "headingKeywords": {}
+    },
+    {
+      "src": "packages/cli/test/functional/test_site/testWeb3FormPlugin.md",
+      "headings": {},
+      "headingKeywords": {}
+    },
+    {
+      "src": "packages/cli/test/functional/test_site/test_md_fragment.md",
+      "headings": {
+        "some-heading": "Some heading"
+      },
+      "headingKeywords": {}
+    },
+    {
+      "src": "packages/cli/test/functional/test_site_algolia_plugin/_markbind/layouts/default.md",
+      "headings": {},
+      "headingKeywords": {}
+    },
+    {
+      "src": "packages/cli/test/functional/test_site_algolia_plugin/_markbind/variables.md",
+      "headings": {},
+      "headingKeywords": {}
+    },
+    {
+      "src": "packages/cli/test/functional/test_site_algolia_plugin/index.md",
+      "title": "Hello World",
+      "headings": {},
+      "headingKeywords": {}
+    },
+    {
+      "src": "packages/cli/test/functional/test_site_convert/test_basic_convert/non_markbind_site/404.md",
+      "title": "Page not found",
+      "headings": {},
+      "headingKeywords": {}
+    },
+    {
+      "src": "packages/cli/test/functional/test_site_convert/test_basic_convert/non_markbind_site/Home.md",
+      "headings": {},
+      "headingKeywords": {}
+    },
+    {
+      "src": "packages/cli/test/functional/test_site_convert/test_basic_convert/non_markbind_site/Page-1.md",
+      "headings": {
+        "page-1": "Page 1"
+      },
+      "headingKeywords": {}
+    },
+    {
+      "src": "packages/cli/test/functional/test_site_convert/test_basic_convert/non_markbind_site/_Footer.md",
+      "headings": {},
+      "headingKeywords": {}
+    },
+    {
+      "src": "packages/cli/test/functional/test_site_convert/test_basic_convert/non_markbind_site/_Sidebar.md",
+      "headings": {},
+      "headingKeywords": {}
+    },
+    {
+      "src": "packages/cli/test/functional/test_site_convert/test_basic_convert/non_markbind_site/contents/topic1.md",
+      "headings": {
+        "topic-1": "Topic 1"
+      },
+      "headingKeywords": {}
+    },
+    {
+      "src": "packages/cli/test/functional/test_site_convert/test_basic_convert/non_markbind_site/contents/topic2.md",
+      "headings": {},
+      "headingKeywords": {}
+    },
+    {
+      "src": "packages/cli/test/functional/test_site_convert/test_basic_convert/non_markbind_site/contents/topic3a.md",
+      "headings": {},
+      "headingKeywords": {}
+    },
+    {
+      "src": "packages/cli/test/functional/test_site_convert/test_basic_convert/non_markbind_site/contents/topic3b.md",
+      "headings": {},
+      "headingKeywords": {}
+    },
+    {
+      "src": "packages/cli/test/functional/test_site_convert/test_navigation_convert/non_markbind_site/404.md",
+      "title": "Page not found",
+      "headings": {},
+      "headingKeywords": {}
+    },
+    {
+      "src": "packages/cli/test/functional/test_site_convert/test_navigation_convert/non_markbind_site/Home.md",
+      "headings": {},
+      "headingKeywords": {}
+    },
+    {
+      "src": "packages/cli/test/functional/test_site_convert/test_navigation_convert/non_markbind_site/Page-1.md",
+      "headings": {
+        "page-1": "Page 1"
+      },
+      "headingKeywords": {}
+    },
+    {
+      "src": "packages/cli/test/functional/test_site_convert/test_navigation_convert/non_markbind_site/README.md",
+      "headings": {
+        "readme": "Readme"
+      },
+      "headingKeywords": {}
+    },
+    {
+      "src": "packages/cli/test/functional/test_site_convert/test_navigation_convert/non_markbind_site/contents/topic1.md",
+      "headings": {
+        "topic-1": "Topic 1"
+      },
+      "headingKeywords": {}
+    },
+    {
+      "src": "packages/cli/test/functional/test_site_convert/test_navigation_convert/non_markbind_site/contents/topic2.md",
+      "headings": {},
+      "headingKeywords": {}
+    },
+    {
+      "src": "packages/cli/test/functional/test_site_convert/test_navigation_convert/non_markbind_site/contents/topic3a.md",
+      "headings": {},
+      "headingKeywords": {}
+    },
+    {
+      "src": "packages/cli/test/functional/test_site_convert/test_navigation_convert/non_markbind_site/contents/topic3b.md",
+      "headings": {},
+      "headingKeywords": {}
+    },
+    {
+      "src": "packages/cli/test/functional/test_site_convert/test_navigation_convert/non_markbind_site/test_folder/extra_1.md",
+      "headings": {
+        "sample-content-in-another-folder-which-is-not-named-content": "Sample content in another folder which is not named content"
+      },
+      "headingKeywords": {}
+    },
+    {
+      "src": "packages/cli/test/functional/test_site_convert/test_navigation_convert/non_markbind_site/test_folder/extra_2.md",
+      "headings": {
+        "sample-content-in-another-folder-which-is-not-named-content": "Sample content in another folder which is not named content"
+      },
+      "headingKeywords": {}
+    },
+    {
+      "src": "packages/cli/test/functional/test_site_convert/test_navigation_convert/non_markbind_site/test_folder/extra_3.md",
+      "headings": {
+        "sample-content-in-another-folder-which-is-not-named-content": "Sample content in another folder which is not named content"
+      },
+      "headingKeywords": {}
+    },
+    {
+      "src": "packages/cli/test/functional/test_site_special_tags/_markbind/layouts/default.md",
+      "headings": {},
+      "headingKeywords": {}
+    },
+    {
+      "src": "packages/cli/test/functional/test_site_special_tags/_markbind/variables.md",
+      "headings": {},
+      "headingKeywords": {}
+    },
+    {
+      "src": "packages/cli/test/functional/test_site_special_tags/index.md",
+      "headings": {
+        "functional-test-for-htmlparser2-and-markdown-it-patches-for-special-tags": "Functional test for htmlparser2 and markdown-it patches for special tags",
+        "so-far-as-to-comply-with-the-commonmark-spec": "So far as to comply with the commonmark spec"
+      },
+      "headingKeywords": {}
+    },
+    {
+      "src": "packages/cli/test/functional/test_site_table_plugin/_markbind/layouts/default.md",
+      "headings": {},
+      "headingKeywords": {}
+    },
+    {
+      "src": "packages/cli/test/functional/test_site_table_plugin/index.md",
+      "headings": {
+        "welcome-to-markbind": "Welcome to MarkBind"
+      },
+      "headingKeywords": {}
+    },
+    {
+      "src": "packages/cli/test/functional/test_site_table_plugin/others/inclusionInsideTable.md",
+      "headings": {},
+      "headingKeywords": {}
+    },
+    {
+      "src": "packages/cli/test/functional/test_site_table_plugin/others/tableToBeIncluded.md",
+      "headings": {},
+      "headingKeywords": {}
+    },
+    {
+      "src": "packages/core-web/README.md",
+      "headings": {
+        "markbind-core-web": "MarkBind Core Web"
+      },
+      "headingKeywords": {}
+    },
+    {
+      "src": "packages/core-web/node_modules/hash-sum/readme.md",
+      "headings": {
+        "hash-sum": "hash-sum",
+        "install": "install",
+        "features": "features",
+        "sum-value": "sum(value)",
+        "license": "license"
+      },
+      "headingKeywords": {}
+    },
+    {
+      "src": "packages/core-web/node_modules/vue-loader/README.md",
+      "headings": {
+        "vue-loader": "vue-loader ",
+        "v17-2-1-only-options": "v17.2.1+ Only Options",
+        "v16-only-options": "v16+ Only Options",
+        "what-is-vue-loader": "What is Vue Loader?",
+        "how-it-works": "How It Works"
+      },
+      "headingKeywords": {}
+    },
+    {
+      "src": "packages/core/README.md",
+      "headings": {
+        "markbind-core": "MarkBind Core"
+      },
+      "headingKeywords": {}
+    },
+    {
+      "src": "packages/core/node_modules/@babel/code-frame/README.md",
+      "headings": {
+        "babel-code-frame": "@babel/code-frame",
+        "install": "Install"
+      },
+      "headingKeywords": {}
+    },
+    {
+      "src": "packages/core/node_modules/@jest/types/README.md",
+      "headings": {
+        "jest-types": "@jest/types"
+      },
+      "headingKeywords": {}
+    },
+    {
+      "src": "packages/core/node_modules/@sinonjs/commons/README.md",
+      "headings": {
+        "commons": "commons",
+        "rules": "Rules"
+      },
+      "headingKeywords": {}
+    },
+    {
+      "src": "packages/core/node_modules/@sinonjs/commons/lib/prototypes/README.md",
+      "headings": {
+        "prototypes": "Prototypes",
+        "without-cached-references": "Without cached references",
+        "with-cached-references": "With cached references"
+      },
+      "headingKeywords": {}
+    },
+    {
+      "src": "packages/core/node_modules/@sinonjs/fake-timers/README.md",
+      "headings": {
+        "sinonjs-fake-timers": "@sinonjs/fake-timers",
+        "autocomplete-intellisense-and-typescript-definitions": "Autocomplete, IntelliSense and TypeScript definitions",
+        "installation": "Installation",
+        "usage": "Usage",
+        "faking-the-native-timers": "Faking the native timers",
+        "api-reference": "API Reference",
+        "var-clock-faketimers-createclock-now-looplimit": "var clock = FakeTimers.createClock([now[, loopLimit]])",
+        "var-clock-faketimers-install-config": "var clock = FakeTimers.install([config])",
+        "var-id-clock-settimeout-callback-timeout": "var id = clock.setTimeout(callback, timeout)",
+        "clock-cleartimeout-id": "clock.clearTimeout(id)",
+        "var-id-clock-setinterval-callback-timeout": "var id = clock.setInterval(callback, timeout)",
+        "clock-clearinterval-id": "clock.clearInterval(id)",
+        "var-id-clock-setimmediate-callback": "var id = clock.setImmediate(callback)",
+        "clock-clearimmediate-id": "clock.clearImmediate(id)",
+        "clock-requestanimationframe-callback": "clock.requestAnimationFrame(callback)",
+        "clock-cancelanimationframe-id": "clock.cancelAnimationFrame(id)",
+        "clock-requestidlecallback-callback-timeout": "clock.requestIdleCallback(callback[, timeout])",
+        "clock-cancelidlecallback-id": "clock.cancelIdleCallback(id)",
+        "clock-counttimers": "clock.countTimers()",
+        "clock-hrtime-prevtime": "clock.hrtime(prevTime?)",
+        "clock-nexttick-callback": "clock.nextTick(callback)",
+        "clock-performance-now": "clock.performance.now()",
+        "clock-tick-time-await-clock-tickasync-time": "clock.tick(time) / await clock.tickAsync(time)",
+        "clock-next-await-clock-nextasync": "clock.next() / await clock.nextAsync()",
+        "clock-reset": "clock.reset()",
+        "clock-runall-await-clock-runallasync": "clock.runAll() / await clock.runAllAsync()",
+        "clock-runmicrotasks": "clock.runMicrotasks()",
+        "clock-runtoframe": "clock.runToFrame()",
+        "clock-runtolast-await-clock-runtolastasync": "clock.runToLast() / await clock.runToLastAsync()",
+        "clock-setsystemtime-now": "clock.setSystemTime([now])",
+        "clock-uninstall": "clock.uninstall()",
+        "date": "Date",
+        "performance": "Performance",
+        "faketimers-withglobal": "FakeTimers.withGlobal",
+        "running-tests": "Running tests",
+        "on-node": "On node:",
+        "in-the-browser": "In the browser",
+        "license": "License"
+      },
+      "headingKeywords": {}
+    },
+    {
+      "src": "packages/core/node_modules/@types/yargs/README.md",
+      "headings": {
+        "installation": "Installation",
+        "summary": "Summary",
+        "details": "Details",
+        "additional-details": "Additional Details",
+        "credits": "Credits"
+      },
+      "headingKeywords": {}
+    },
+    {
+      "src": "packages/core/node_modules/ansi-styles/readme.md",
+      "headings": {
+        "ansi-styles": "ansi-styles",
+        "install": "Install",
+        "usage": "Usage",
+        "api": "API",
+        "styles": "Styles",
+        "modifiers": "Modifiers",
+        "colors": "Colors",
+        "background-colors": "Background colors",
+        "advanced-usage": "Advanced usage",
+        "256-16-million-truecolor-support": "256 / 16 million (TrueColor) support",
+        "related": "Related",
+        "maintainers": "Maintainers",
+        "for-enterprise": "For enterprise"
+      },
+      "headingKeywords": {}
+    },
+    {
+      "src": "packages/core/node_modules/bootswatch/README.md",
+      "headings": {
+        "bootswatch": "Bootswatch",
+        "usage": "Usage",
+        "via-pre-compiled-asset": "Via Pre-compiled Asset",
+        "via-cdn": "Via CDN",
+        "via-sass-imports": "Via Sass Imports",
+        "via-npm": "Via npm",
+        "via-ruby-gem": "Via Ruby Gem",
+        "via-api": "Via API",
+        "customization": "Customization",
+        "contributing": "Contributing",
+        "author": "Author",
+        "thanks": "Thanks",
+        "copyright-and-license": "Copyright and License"
+      },
+      "headingKeywords": {}
+    },
+    {
+      "src": "packages/core/node_modules/jest-mock/README.md",
+      "headings": {
+        "jest-mock": "jest-mock",
+        "api": "API",
+        "constructor-global": "constructor(global)",
+        "generatefrommetadata-metadata": "generateFromMetadata(metadata)",
+        "getmetadata-component": "getMetadata(component)",
+        "fn-implementation": "fn(implementation?)"
+      },
+      "headingKeywords": {}
+    },
+    {
+      "src": "packages/core/node_modules/pretty-format/README.md",
+      "headings": {
+        "pretty-format": "pretty-format",
+        "installation": "Installation",
+        "usage": "Usage",
+        "usage-with-options": "Usage with options",
+        "usage-with-plugins": "Usage with plugins",
+        "usage-in-jest": "Usage in Jest",
+        "writing-plugins": "Writing plugins",
+        "test": "test",
+        "serialize": "serialize",
+        "config": "config",
+        "example-of-serialize-and-test": "Example of serialize and test",
+        "print": "print",
+        "example-of-print-and-test": "Example of print and test"
+      },
+      "headingKeywords": {}
+    },
+    {
+      "src": "packages/core/node_modules/react-is/README.md",
+      "headings": {
+        "react-is": "react-is",
+        "installation": "Installation",
+        "usage": "Usage",
+        "determining-if-a-component-is-valid": "Determining if a Component is Valid",
+        "determining-an-element-s-type": "Determining an Element's Type"
+      },
+      "headingKeywords": {}
+    },
+    {
+      "src": "packages/core/template/default/404.md",
+      "title": "Page not found",
+      "headings": {},
+      "headingKeywords": {}
+    },
+    {
+      "src": "packages/core/template/default/_markbind/layouts/404.md",
+      "headings": {},
+      "headingKeywords": {}
+    },
+    {
+      "src": "packages/core/template/default/_markbind/layouts/default.md",
+      "headings": {},
+      "headingKeywords": {}
+    },
+    {
+      "src": "packages/core/template/default/_markbind/variables.md",
+      "headings": {},
+      "headingKeywords": {}
+    },
+    {
+      "src": "packages/core/template/default/contents/topic1.md",
+      "title": "Topic 1",
+      "headings": {
+        "topic-1": "Topic 1"
+      },
+      "headingKeywords": {}
+    },
+    {
+      "src": "packages/core/template/default/contents/topic2.md",
+      "title": "Topic 2",
+      "headings": {
+        "topic-2": "Topic 2"
+      },
+      "headingKeywords": {}
+    },
+    {
+      "src": "packages/core/template/default/contents/topic3a.md",
+      "title": "Topic 3a",
+      "headings": {
+        "topic-3a": "Topic 3a"
+      },
+      "headingKeywords": {}
+    },
+    {
+      "src": "packages/core/template/default/contents/topic3b.md",
+      "title": "Topic 3b",
+      "headings": {
+        "topic-3b": "Topic 3b"
+      },
+      "headingKeywords": {}
+    },
+    {
+      "src": "packages/core/template/default/index.md",
+      "title": "Home Page",
+      "headings": {
+        "what-just-happened": "What just happened?",
+        "navigating-this-site": "Navigating this site",
+        "guide-to-markbind": "Guide to MarkBind"
+      },
+      "headingKeywords": {}
+    },
+    {
+      "src": "packages/core/template/minimal/_markbind/layouts/default.md",
+      "headings": {},
+      "headingKeywords": {}
+    },
+    {
+      "src": "packages/core/template/minimal/_markbind/variables.md",
+      "headings": {},
+      "headingKeywords": {}
+    },
+    {
+      "src": "packages/core/template/minimal/index.md",
+      "headings": {
+        "welcome-to-markbind": "Welcome to MarkBind"
+      },
+      "headingKeywords": {}
+    },
+    {
+      "src": "packages/core/template/portfolio/404.md",
+      "title": "Page not found",
+      "headings": {},
+      "headingKeywords": {}
+    },
+    {
+      "src": "packages/core/template/portfolio/_markbind/layouts/404.md",
+      "headings": {},
+      "headingKeywords": {}
+    },
+    {
+      "src": "packages/core/template/portfolio/_markbind/layouts/default.md",
+      "headings": {},
+      "headingKeywords": {}
+    },
+    {
+      "src": "packages/core/template/portfolio/_markbind/variables.md",
+      "headings": {},
+      "headingKeywords": {}
+    },
+    {
+      "src": "packages/core/template/portfolio/contents/experience.md",
+      "headings": {
+        "experience": "Experience"
+      },
+      "headingKeywords": {}
+    },
+    {
+      "src": "packages/core/template/portfolio/contents/project1.md",
+      "headings": {
+        "project-1": "Example project: iP for CS2103"
+      },
+      "headingKeywords": {}
+    },
+    {
+      "src": "packages/core/template/portfolio/contents/project2.md",
+      "headings": {
+        "project-2": "Project 2"
+      },
+      "headingKeywords": {}
+    },
+    {
+      "src": "packages/core/template/portfolio/contents/projects.md",
+      "headings": {
+        "projects": "Projects",
+        "project-1": "Example project: iP for CS2103",
+        "project-2": "Project 2",
+        "other-projects": "Other projects"
+      },
+      "headingKeywords": {}
+    },
+    {
+      "src": "packages/core/template/portfolio/contents/skills.md",
+      "headings": {
+        "skills": "Skills"
+      },
+      "headingKeywords": {}
+    },
+    {
+      "src": "packages/core/template/portfolio/index.md",
+      "title": "Portfolio",
+      "headings": {
+        "about-me": "About me",
+        "skills": "Skills",
+        "experience": "Experience",
+        "projects": "Projects",
+        "project-1": "Example project: iP for CS2103",
+        "project-2": "Project 2",
+        "other-projects": "Other projects"
+      },
+      "headingKeywords": {}
+    },
+    {
+      "src": "packages/core/template/project/_markbind/layouts/default.md",
+      "headings": {},
+      "headingKeywords": {}
+    },
+    {
+      "src": "packages/core/template/project/_markbind/variables.md",
+      "headings": {},
+      "headingKeywords": {}
+    },
+    {
+      "src": "packages/core/template/project/developerGuide/Configuration.md",
+      "title": "Configuration guide",
+      "headings": {
+        "configuration-guide": "Configuration guide"
+      },
+      "headingKeywords": {}
+    },
+    {
+      "src": "packages/core/template/project/developerGuide/Design.md",
+      "title": "Design",
+      "headings": {
+        "design": "Design",
+        "architecture": "Architecture",
+        "component-1": "Component 1",
+        "component-2": "Component 2"
+      },
+      "headingKeywords": {}
+    },
+    {
+      "src": "packages/core/template/project/developerGuide/DevOps.md",
+      "title": "DevOps guide",
+      "headings": {
+        "devops-guide": "DevOps guide",
+        "build-automation": "Build automation",
+        "continuous-integration-ci": "Continuous integration (CI)",
+        "code-coverage": "Code coverage",
+        "repository-wide-checks": "Repository-wide checks",
+        "making-a-release": "Making a release"
+      },
+      "headingKeywords": {}
+    },
+    {
+      "src": "packages/core/template/project/developerGuide/DeveloperGuide.md",
+      "title": "Developer Guide",
+      "headings": {
+        "projectex-developer-guide": "ProjectEx Developer Guide",
+        "introduction": "Introduction",
+        "purpose-of-this-guide": "Purpose of this Guide",
+        "acknowledgements": "Acknowledgements"
+      },
+      "headingKeywords": {}
+    },
+    {
+      "src": "packages/core/template/project/developerGuide/Documentation.md",
+      "title": "Documentation guide",
+      "headings": {
+        "documentation-guide": "Documentation Guide"
+      },
+      "headingKeywords": {}
+    },
+    {
+      "src": "packages/core/template/project/developerGuide/Implementation.md",
+      "title": "Implementation",
+      "headings": {
+        "implementation": "Implementation",
+        "proposed-featurex-implementation": "[Proposed] FeatureX Implementation",
+        "proposed-data-archiving": "[Proposed] Data archiving"
+      },
+      "headingKeywords": {}
+    },
+    {
+      "src": "packages/core/template/project/developerGuide/Requirements.md",
+      "title": "Requirements",
+      "headings": {
+        "requirements": "Requirements",
+        "product-scope": "Product scope",
+        "user-stories": "User stories",
+        "use-cases": "Use cases",
+        "non-functional-requirements": "Non-Functional Requirements"
+      },
+      "headingKeywords": {}
+    },
+    {
+      "src": "packages/core/template/project/developerGuide/SettingUp.md",
+      "title": "Setting up and getting started",
+      "headings": {
+        "setting-up-and-getting-started": "Setting up and getting started",
+        "setting-up-the-project-in-your-computer": "Setting up the project in your computer",
+        "before-writing-code": "Before writing code"
+      },
+      "headingKeywords": {}
+    },
+    {
+      "src": "packages/core/template/project/developerGuide/Testing.md",
+      "title": "Testing guide",
+      "headings": {
+        "testing-guide": "Testing guide",
+        "running-tests": "Running tests",
+        "types-of-tests": "Types of tests"
+      },
+      "headingKeywords": {}
+    },
+    {
+      "src": "packages/core/template/project/developerGuide/TracingCode.md",
+      "title": "Tutorial: Tracing code",
+      "headings": {
+        "tutorial-tracing-code": "Tutorial: Tracing code",
+        "before-we-start": "Before we start",
+        "setting-a-breakpoint": "Setting a breakpoint",
+        "tracing-the-execution-path": "Tracing the execution path"
+      },
+      "headingKeywords": {}
+    },
+    {
+      "src": "packages/core/template/project/index.md",
+      "title": "",
+      "headings": {
+        "projectex": "ProjectEx"
+      },
+      "headingKeywords": {}
+    },
+    {
+      "src": "packages/core/template/project/team/AboutUs.md",
+      "title": "About Us",
+      "headings": {
+        "about-us": "About Us",
+        "project-team": "Project team",
+        "john-doe": "John Doe",
+        "jane-doe": "Jane Doe",
+        "johnny-doe": "Johnny Doe",
+        "jean-doe": "Jean Doe",
+        "james-doe": "James Doe"
+      },
+      "headingKeywords": {}
+    },
+    {
+      "src": "packages/core/template/project/team/johndoe.md",
+      "title": "Portfolio Page",
+      "headings": {
+        "project-projectex": "Project: ProjectEx"
+      },
+      "headingKeywords": {}
+    },
+    {
+      "src": "packages/core/template/project/userGuide/FAQ.md",
+      "title": "FAQ",
+      "headings": {
+        "faq": "FAQ"
+      },
+      "headingKeywords": {}
+    },
+    {
+      "src": "packages/core/template/project/userGuide/Features.md",
+      "title": "Features",
+      "headings": {
+        "features": "Features",
+        "featurex": "FeatureX",
+        "y-feature": "Y Feature",
+        "future-feature-z-coming-in-v2-0": "Future Feature Z [coming in v2.0]"
+      },
+      "headingKeywords": {}
+    },
+    {
+      "src": "packages/core/template/project/userGuide/QuickStart.md",
+      "title": "Quick Start",
+      "headings": {
+        "quick-start": "Quick start"
+      },
+      "headingKeywords": {}
+    },
+    {
+      "src": "packages/core/template/project/userGuide/UserGuide.md",
+      "title": "User Guide",
+      "headings": {
+        "projectex-user-guide": "ProjectEx User Guide",
+        "introduction": "Introduction",
+        "purpose-of-this-guide": "Purpose of this Guide"
+      },
+      "headingKeywords": {}
+    },
+    {
+      "src": "packages/vue-components/README.md",
+      "headings": {
+        "markbind-vue-components": "MarkBind Vue components",
+        "license": "License"
+      },
+      "headingKeywords": {}
+    },
+    {
+      "src": "packages/vue-components/node_modules/@babel/code-frame/README.md",
+      "headings": {
+        "babel-code-frame": "@babel/code-frame",
+        "install": "Install"
+      },
+      "headingKeywords": {}
+    },
+    {
+      "src": "packages/vue-components/node_modules/@floating-ui/core/README.md",
+      "headings": {
+        "floating-ui-core": "@floating-ui/core"
+      },
+      "headingKeywords": {}
+    },
+    {
+      "src": "packages/vue-components/node_modules/@floating-ui/dom/README.md",
+      "headings": {
+        "floating-ui-dom": "@floating-ui/dom"
+      },
+      "headingKeywords": {}
+    },
+    {
+      "src": "packages/vue-components/node_modules/@jest/core/README.md",
+      "headings": {
+        "jest-core": "@jest/core"
+      },
+      "headingKeywords": {}
+    },
+    {
+      "src": "packages/vue-components/node_modules/@jest/types/README.md",
+      "headings": {
+        "jest-types": "@jest/types"
+      },
+      "headingKeywords": {}
+    },
+    {
+      "src": "packages/vue-components/node_modules/@sinonjs/commons/README.md",
+      "headings": {
+        "commons": "commons",
+        "rules": "Rules"
+      },
+      "headingKeywords": {}
+    },
+    {
+      "src": "packages/vue-components/node_modules/@sinonjs/commons/lib/prototypes/README.md",
+      "headings": {
+        "prototypes": "Prototypes",
+        "without-cached-references": "Without cached references",
+        "with-cached-references": "With cached references"
+      },
+      "headingKeywords": {}
+    },
+    {
+      "src": "packages/vue-components/node_modules/@sinonjs/fake-timers/README.md",
+      "headings": {
+        "sinonjs-fake-timers": "@sinonjs/fake-timers",
+        "autocomplete-intellisense-and-typescript-definitions": "Autocomplete, IntelliSense and TypeScript definitions",
+        "installation": "Installation",
+        "usage": "Usage",
+        "faking-the-native-timers": "Faking the native timers",
+        "api-reference": "API Reference",
+        "var-clock-faketimers-createclock-now-looplimit": "var clock = FakeTimers.createClock([now[, loopLimit]])",
+        "var-clock-faketimers-install-config": "var clock = FakeTimers.install([config])",
+        "var-id-clock-settimeout-callback-timeout": "var id = clock.setTimeout(callback, timeout)",
+        "clock-cleartimeout-id": "clock.clearTimeout(id)",
+        "var-id-clock-setinterval-callback-timeout": "var id = clock.setInterval(callback, timeout)",
+        "clock-clearinterval-id": "clock.clearInterval(id)",
+        "var-id-clock-setimmediate-callback": "var id = clock.setImmediate(callback)",
+        "clock-clearimmediate-id": "clock.clearImmediate(id)",
+        "clock-requestanimationframe-callback": "clock.requestAnimationFrame(callback)",
+        "clock-cancelanimationframe-id": "clock.cancelAnimationFrame(id)",
+        "clock-requestidlecallback-callback-timeout": "clock.requestIdleCallback(callback[, timeout])",
+        "clock-cancelidlecallback-id": "clock.cancelIdleCallback(id)",
+        "clock-counttimers": "clock.countTimers()",
+        "clock-hrtime-prevtime": "clock.hrtime(prevTime?)",
+        "clock-nexttick-callback": "clock.nextTick(callback)",
+        "clock-performance-now": "clock.performance.now()",
+        "clock-tick-time-await-clock-tickasync-time": "clock.tick(time) / await clock.tickAsync(time)",
+        "clock-next-await-clock-nextasync": "clock.next() / await clock.nextAsync()",
+        "clock-jump-time": "clock.jump(time)",
+        "clock-reset": "clock.reset()",
+        "clock-runall-await-clock-runallasync": "clock.runAll() / await clock.runAllAsync()",
+        "clock-runmicrotasks": "clock.runMicrotasks()",
+        "clock-runtoframe": "clock.runToFrame()",
+        "clock-runtolast-await-clock-runtolastasync": "clock.runToLast() / await clock.runToLastAsync()",
+        "clock-setsystemtime-now": "clock.setSystemTime([now])",
+        "clock-uninstall": "clock.uninstall()",
+        "date": "Date",
+        "performance": "Performance",
+        "faketimers-withglobal": "FakeTimers.withGlobal",
+        "running-tests": "Running tests",
+        "on-node": "On node:",
+        "in-the-browser": "In the browser",
+        "license": "License"
+      },
+      "headingKeywords": {}
+    },
+    {
+      "src": "packages/vue-components/node_modules/@tootallnate/once/README.md",
+      "headings": {
+        "tootallnate-once": "@tootallnate/once",
+        "creates-a-promise-that-waits-for-a-single-event": "Creates a Promise that waits for a single event",
+        "installation": "Installation",
+        "api": "API",
+        "once-emitter-eventemitter-name-string-opts-onceoptions-promise-args": "once(emitter: EventEmitter, name: string, opts?: OnceOptions): Promise&lt;[...Args]&gt;",
+        "onceoptions": "OnceOptions"
+      },
+      "headingKeywords": {}
+    },
+    {
+      "src": "packages/vue-components/node_modules/@types/yargs/README.md",
+      "headings": {
+        "installation": "Installation",
+        "summary": "Summary",
+        "details": "Details",
+        "additional-details": "Additional Details",
+        "credits": "Credits"
+      },
+      "headingKeywords": {}
+    },
+    {
+      "src": "packages/vue-components/node_modules/@vue/vue3-jest/node_modules/ansi-styles/readme.md",
+      "headings": {
+        "ansi-styles": "ansi-styles ",
+        "install": "Install",
+        "usage": "Usage",
+        "api": "API",
+        "styles": "Styles",
+        "modifiers": "Modifiers",
+        "colors": "Colors",
+        "background-colors": "Background colors",
+        "advanced-usage": "Advanced usage",
+        "256-16-million-truecolor-support": "256 / 16 million (TrueColor) support",
+        "related": "Related",
+        "maintainers": "Maintainers",
+        "license": "License"
+      },
+      "headingKeywords": {}
+    },
+    {
+      "src": "packages/vue-components/node_modules/@vue/vue3-jest/node_modules/chalk/readme.md",
+      "headings": {
+        "see-what-s-new-in-chalk-2": "See what's new in Chalk 2",
+        "highlights": "Highlights",
+        "install": "Install",
+        "usage": "Usage",
+        "api": "API",
+        "chalk-style-style-string-string": "chalk.&lt;style&gt;[.&lt;style&gt;...](string, [string...])",
+        "chalk-enabled": "chalk.enabled",
+        "chalk-level": "chalk.level",
+        "chalk-supportscolor": "chalk.supportsColor",
+        "styles": "Styles",
+        "modifiers": "Modifiers",
+        "colors": "Colors",
+        "background-colors": "Background colors",
+        "tagged-template-literal": "Tagged template literal",
+        "256-and-truecolor-color-support": "256 and Truecolor color support",
+        "windows": "Windows",
+        "origin-story": "Origin story",
+        "related": "Related",
+        "maintainers": "Maintainers",
+        "license": "License"
+      },
+      "headingKeywords": {}
+    },
+    {
+      "src": "packages/vue-components/node_modules/@vue/vue3-jest/node_modules/convert-source-map/README.md",
+      "headings": {
+        "convert-source-map": "convert-source-map ",
+        "api": "API",
+        "fromobject-obj": "fromObject(obj)",
+        "fromjson-json": "fromJSON(json)",
+        "frombase64-base64": "fromBase64(base64)",
+        "fromcomment-comment": "fromComment(comment)",
+        "frommapfilecomment-comment-mapfiledir": "fromMapFileComment(comment, mapFileDir)",
+        "fromsource-source": "fromSource(source)",
+        "frommapfilesource-source-mapfiledir": "fromMapFileSource(source, mapFileDir)",
+        "toobject": "toObject()",
+        "tojson-space": "toJSON([space])",
+        "tobase64": "toBase64()",
+        "tocomment-options": "toComment([options])",
+        "addproperty-key-value": "addProperty(key, value)",
+        "setproperty-key-value": "setProperty(key, value)",
+        "getproperty-key": "getProperty(key)",
+        "removecomments-src": "removeComments(src)",
+        "removemapfilecomments-src": "removeMapFileComments(src)",
+        "commentregex": "commentRegex",
+        "mapfilecommentregex": "mapFileCommentRegex",
+        "generatemapfilecomment-file-options": "generateMapFileComment(file, [options])"
+      },
+      "headingKeywords": {}
+    },
+    {
+      "src": "packages/vue-components/node_modules/@vue/vue3-jest/node_modules/has-flag/readme.md",
+      "headings": {
+        "has-flag": "has-flag ",
+        "install": "Install",
+        "usage": "Usage",
+        "api": "API",
+        "hasflag-flag-argv": "hasFlag(flag, [argv])",
+        "license": "License"
+      },
+      "headingKeywords": {}
+    },
+    {
+      "src": "packages/vue-components/node_modules/@vue/vue3-jest/node_modules/source-map/CHANGELOG.md",
+      "headings": {
+        "change-log": "Change Log",
+        "0-5-6": "0.5.6",
+        "0-5-5": "0.5.5",
+        "0-5-4": "0.5.4",
+        "0-5-3": "0.5.3",
+        "0-5-2": "0.5.2",
+        "0-5-1": "0.5.1",
+        "0-5-0": "0.5.0",
+        "0-4-4": "0.4.4",
+        "0-4-3": "0.4.3",
+        "0-4-2": "0.4.2",
+        "0-4-1": "0.4.1",
+        "0-4-0": "0.4.0",
+        "0-3-0": "0.3.0",
+        "0-2-0": "0.2.0",
+        "0-1-43": "0.1.43",
+        "0-1-42": "0.1.42",
+        "0-1-41": "0.1.41",
+        "0-1-40": "0.1.40",
+        "0-1-39": "0.1.39",
+        "0-1-38": "0.1.38",
+        "0-1-37": "0.1.37",
+        "0-1-36": "0.1.36",
+        "0-1-35": "0.1.35",
+        "0-1-34": "0.1.34",
+        "0-1-33": "0.1.33",
+        "0-1-32": "0.1.32",
+        "0-1-31": "0.1.31",
+        "0-1-30": "0.1.30",
+        "0-1-29": "0.1.29",
+        "0-1-28": "0.1.28",
+        "0-1-27": "0.1.27",
+        "0-1-26": "0.1.26",
+        "0-1-25": "0.1.25",
+        "0-1-24": "0.1.24",
+        "0-1-23": "0.1.23",
+        "0-1-22": "0.1.22",
+        "0-1-21": "0.1.21",
+        "0-1-20": "0.1.20",
+        "0-1-19": "0.1.19",
+        "0-1-18": "0.1.18",
+        "0-1-17": "0.1.17",
+        "0-1-16": "0.1.16",
+        "0-1-15": "0.1.15",
+        "0-1-14": "0.1.14",
+        "0-1-13": "0.1.13",
+        "0-1-12": "0.1.12",
+        "0-1-11": "0.1.11",
+        "0-1-10": "0.1.10"
+      },
+      "headingKeywords": {}
+    },
+    {
+      "src": "packages/vue-components/node_modules/@vue/vue3-jest/node_modules/source-map/README.md",
+      "headings": {
+        "source-map": "Source Map",
+        "use-with-node": "Use with Node",
+        "use-on-the-web": "Use on the Web",
+        "table-of-contents": "Table of Contents",
+        "examples": "Examples",
+        "consuming-a-source-map": "Consuming a source map",
+        "generating-a-source-map": "Generating a source map",
+        "api": "API",
+        "sourcemapconsumer": "SourceMapConsumer",
+        "sourcemapgenerator": "SourceMapGenerator",
+        "sourcenode": "SourceNode"
+      },
+      "headingKeywords": {}
+    },
+    {
+      "src": "packages/vue-components/node_modules/@vue/vue3-jest/node_modules/supports-color/readme.md",
+      "headings": {
+        "supports-color": "supports-color ",
+        "install": "Install",
+        "usage": "Usage",
+        "api": "API",
+        "info": "Info",
+        "related": "Related",
+        "maintainers": "Maintainers",
+        "license": "License"
+      },
+      "headingKeywords": {}
+    },
+    {
+      "src": "packages/vue-components/node_modules/acorn-globals/README.md",
+      "headings": {
+        "acorn-globals": "acorn-globals",
+        "installation": "Installation",
+        "usage": "Usage",
+        "security-contact-information": "Security contact information",
+        "license": "License"
+      },
+      "headingKeywords": {}
+    },
+    {
+      "src": "packages/vue-components/node_modules/acorn-walk/CHANGELOG.md",
+      "headings": {
+        "8-3-4-2024-09-09": "8.3.4 (2024-09-09)",
+        "bug-fixes": "Bug fixes",
+        "8-3-3-2024-01-11": "8.3.3 (2024-01-11)",
+        "bug-fixes-2": "Bug fixes",
+        "8-3-2-2024-01-11": "8.3.2 (2024-01-11)",
+        "bug-fixes-3": "Bug fixes",
+        "8-3-1-2023-12-06": "8.3.1 (2023-12-06)",
+        "bug-fixes-4": "Bug fixes",
+        "8-3-0-2023-10-26": "8.3.0 (2023-10-26)",
+        "new-features": "New features",
+        "8-2-0-2021-09-06": "8.2.0 (2021-09-06)",
+        "new-features-2": "New features",
+        "8-1-1-2021-06-29": "8.1.1 (2021-06-29)",
+        "bug-fixes-5": "Bug fixes",
+        "8-1-0-2021-04-24": "8.1.0 (2021-04-24)",
+        "new-features-3": "New features",
+        "8-0-2-2021-01-25": "8.0.2 (2021-01-25)",
+        "bug-fixes-6": "Bug fixes",
+        "8-0-0-2021-01-05": "8.0.0 (2021-01-05)",
+        "bug-fixes-7": "Bug fixes",
+        "8-0-0-2020-08-12": "8.0.0 (2020-08-12)",
+        "new-features-4": "New features",
+        "7-2-0-2020-06-17": "7.2.0 (2020-06-17)",
+        "new-features-5": "New features",
+        "7-1-1-2020-02-13": "7.1.1 (2020-02-13)",
+        "bug-fixes-8": "Bug fixes",
+        "7-1-0-2020-02-11": "7.1.0 (2020-02-11)",
+        "new-features-6": "New features",
+        "7-0-0-2017-08-12": "7.0.0 (2017-08-12)",
+        "new-features-7": "New features",
+        "6-2-0-2017-07-04": "6.2.0 (2017-07-04)",
+        "new-features-8": "New features",
+        "6-1-0-2018-09-28": "6.1.0 (2018-09-28)",
+        "new-features-9": "New features",
+        "6-0-1-2018-09-14": "6.0.1 (2018-09-14)",
+        "bug-fixes-9": "Bug fixes",
+        "6-0-0-2018-09-14": "6.0.0 (2018-09-14)",
+        "breaking-changes": "Breaking changes",
+        "5-7-1-2018-06-15": "5.7.1 (2018-06-15)",
+        "bug-fixes-10": "Bug fixes",
+        "5-7-0-2018-06-15": "5.7.0 (2018-06-15)",
+        "bug-fixes-11": "Bug fixes",
+        "5-6-2-2018-06-05": "5.6.2 (2018-06-05)",
+        "bug-fixes-12": "Bug fixes",
+        "5-6-1-2018-06-01": "5.6.1 (2018-06-01)",
+        "bug-fixes-13": "Bug fixes",
+        "5-6-0-2018-05-31": "5.6.0 (2018-05-31)",
+        "bug-fixes-14": "Bug fixes",
+        "5-5-1-2018-03-06": "5.5.1 (2018-03-06)",
+        "bug-fixes-15": "Bug fixes",
+        "5-5-0-2018-02-27": "5.5.0 (2018-02-27)",
+        "bug-fixes-16": "Bug fixes",
+        "5-4-1-2018-02-02": "5.4.1 (2018-02-02)",
+        "bug-fixes-17": "Bug fixes",
+        "5-2-0-2017-10-30": "5.2.0 (2017-10-30)",
+        "bug-fixes-18": "Bug fixes",
+        "5-1-0-2017-07-05": "5.1.0 (2017-07-05)",
+        "new-features-10": "New features",
+        "3-2-0-2016-06-07": "3.2.0 (2016-06-07)",
+        "new-features-11": "New features",
+        "3-1-0-2016-04-18": "3.1.0 (2016-04-18)",
+        "new-features-12": "New features",
+        "2-5-2-2015-10-27": "2.5.2 (2015-10-27)",
+        "fixes": "Fixes"
+      },
+      "headingKeywords": {}
+    },
+    {
+      "src": "packages/vue-components/node_modules/acorn-walk/README.md",
+      "headings": {
+        "acorn-ast-walker": "Acorn AST walker",
+        "community": "Community",
+        "installation": "Installation",
+        "interface": "Interface"
+      },
+      "headingKeywords": {}
+    },
+    {
+      "src": "packages/vue-components/node_modules/acorn/CHANGELOG.md",
+      "headings": {
+        "8-14-1-2025-03-05": "8.14.1 (2025-03-05)",
+        "bug-fixes": "Bug fixes",
+        "8-14-0-2024-10-27": "8.14.0 (2024-10-27)",
+        "new-features": "New features",
+        "bug-fixes-2": "Bug fixes",
+        "8-13-0-2024-10-16": "8.13.0 (2024-10-16)",
+        "new-features-2": "New features",
+        "8-12-1-2024-07-03": "8.12.1 (2024-07-03)",
+        "bug-fixes-3": "Bug fixes",
+        "8-12-0-2024-06-14": "8.12.0 (2024-06-14)",
+        "new-features-3": "New features",
+        "bug-fixes-4": "Bug fixes",
+        "8-11-3-2023-12-29": "8.11.3 (2023-12-29)",
+        "bug-fixes-5": "Bug fixes",
+        "8-11-2-2023-10-27": "8.11.2 (2023-10-27)",
+        "bug-fixes-6": "Bug fixes",
+        "8-11-1-2023-10-26": "8.11.1 (2023-10-26)",
+        "bug-fixes-7": "Bug fixes",
+        "8-11-0-2023-10-26": "8.11.0 (2023-10-26)",
+        "bug-fixes-8": "Bug fixes",
+        "new-features-4": "New features",
+        "8-10-0-2023-07-05": "8.10.0 (2023-07-05)",
+        "new-features-5": "New features",
+        "8-9-0-2023-06-16": "8.9.0 (2023-06-16)",
+        "bug-fixes-9": "Bug fixes",
+        "new-features-6": "New features",
+        "8-8-2-2023-01-23": "8.8.2 (2023-01-23)",
+        "bug-fixes-10": "Bug fixes",
+        "8-8-1-2022-10-24": "8.8.1 (2022-10-24)",
+        "bug-fixes-11": "Bug fixes",
+        "8-8-0-2022-07-21": "8.8.0 (2022-07-21)",
+        "bug-fixes-12": "Bug fixes",
+        "new-features-7": "New features",
+        "8-7-1-2021-04-26": "8.7.1 (2021-04-26)",
+        "bug-fixes-13": "Bug fixes",
+        "8-7-0-2021-12-27": "8.7.0 (2021-12-27)",
+        "new-features-8": "New features",
+        "bug-fixes-14": "Bug fixes",
+        "8-6-0-2021-11-18": "8.6.0 (2021-11-18)",
+        "bug-fixes-15": "Bug fixes",
+        "new-features-9": "New features",
+        "8-5-0-2021-09-06": "8.5.0 (2021-09-06)",
+        "bug-fixes-16": "Bug fixes",
+        "new-features-10": "New features",
+        "8-4-1-2021-06-24": "8.4.1 (2021-06-24)",
+        "bug-fixes-17": "Bug fixes",
+        "8-4-0-2021-06-11": "8.4.0 (2021-06-11)",
+        "new-features-11": "New features",
+        "8-3-0-2021-05-31": "8.3.0 (2021-05-31)",
+        "new-features-12": "New features",
+        "8-2-4-2021-05-04": "8.2.4 (2021-05-04)",
+        "bug-fixes-18": "Bug fixes",
+        "8-2-3-2021-05-04": "8.2.3 (2021-05-04)",
+        "bug-fixes-19": "Bug fixes",
+        "8-2-2-2021-04-29": "8.2.2 (2021-04-29)",
+        "bug-fixes-20": "Bug fixes",
+        "8-2-1-2021-04-24": "8.2.1 (2021-04-24)",
+        "bug-fixes-21": "Bug fixes",
+        "8-2-0-2021-04-24": "8.2.0 (2021-04-24)",
+        "new-features-13": "New features",
+        "8-1-1-2021-04-12": "8.1.1 (2021-04-12)",
+        "various": "Various",
+        "8-1-0-2021-03-09": "8.1.0 (2021-03-09)",
+        "bug-fixes-22": "Bug fixes",
+        "new-features-14": "New features",
+        "8-0-5-2021-01-25": "8.0.5 (2021-01-25)",
+        "bug-fixes-23": "Bug fixes",
+        "8-0-4-2020-10-05": "8.0.4 (2020-10-05)",
+        "bug-fixes-24": "Bug fixes",
+        "8-0-3-2020-10-02": "8.0.3 (2020-10-02)",
+        "bug-fixes-25": "Bug fixes",
+        "8-0-2-2020-09-30": "8.0.2 (2020-09-30)",
+        "bug-fixes-26": "Bug fixes",
+        "8-0-1-2020-08-12": "8.0.1 (2020-08-12)",
+        "bug-fixes-27": "Bug fixes",
+        "8-0-0-2020-08-12": "8.0.0 (2020-08-12)",
+        "bug-fixes-28": "Bug fixes",
+        "new-features-15": "New features",
+        "breaking-changes": "Breaking changes",
+        "7-4-0-2020-08-03": "7.4.0 (2020-08-03)",
+        "new-features-16": "New features",
+        "7-3-1-2020-06-11": "7.3.1 (2020-06-11)",
+        "bug-fixes-29": "Bug fixes",
+        "7-3-0-2020-06-11": "7.3.0 (2020-06-11)",
+        "bug-fixes-30": "Bug fixes",
+        "new-features-17": "New features",
+        "7-2-0-2020-05-09": "7.2.0 (2020-05-09)",
+        "bug-fixes-31": "Bug fixes",
+        "new-features-18": "New features",
+        "6-4-1-2020-03-09": "6.4.1 (2020-03-09)",
+        "bug-fixes-32": "Bug fixes",
+        "7-1-1-2020-03-01": "7.1.1 (2020-03-01)",
+        "bug-fixes-33": "Bug fixes",
+        "7-1-0-2019-09-24": "7.1.0 (2019-09-24)",
+        "bug-fixes-34": "Bug fixes",
+        "new-features-19": "New features",
+        "7-0-0-2019-08-13": "7.0.0 (2019-08-13)",
+        "breaking-changes-2": "Breaking changes",
+        "6-3-0-2019-08-12": "6.3.0 (2019-08-12)",
+        "new-features-20": "New features",
+        "6-2-1-2019-07-21": "6.2.1 (2019-07-21)",
+        "bug-fixes-35": "Bug fixes",
+        "6-2-0-2019-07-04": "6.2.0 (2019-07-04)",
+        "bug-fixes-36": "Bug fixes",
+        "new-features-21": "New features",
+        "6-1-1-2019-02-27": "6.1.1 (2019-02-27)",
+        "bug-fixes-37": "Bug fixes",
+        "6-1-0-2019-02-08": "6.1.0 (2019-02-08)",
+        "bug-fixes-38": "Bug fixes",
+        "new-features-22": "New features",
+        "6-0-7-2019-02-04": "6.0.7 (2019-02-04)",
+        "bug-fixes-39": "Bug fixes",
+        "6-0-6-2019-01-30": "6.0.6 (2019-01-30)",
+        "bug-fixes-40": "Bug fixes",
+        "6-0-5-2019-01-02": "6.0.5 (2019-01-02)",
+        "bug-fixes-41": "Bug fixes",
+        "6-0-4-2018-11-05": "6.0.4 (2018-11-05)",
+        "bug-fixes-42": "Bug fixes",
+        "6-0-3-2018-11-04": "6.0.3 (2018-11-04)",
+        "bug-fixes-43": "Bug fixes",
+        "6-0-2-2018-09-26": "6.0.2 (2018-09-26)",
+        "bug-fixes-44": "Bug fixes",
+        "6-0-1-2018-09-14": "6.0.1 (2018-09-14)",
+        "bug-fixes-45": "Bug fixes",
+        "6-0-0-2018-09-14": "6.0.0 (2018-09-14)",
+        "bug-fixes-46": "Bug fixes",
+        "new-features-23": "New features",
+        "breaking-changes-3": "Breaking changes",
+        "5-7-3-2018-09-10": "5.7.3 (2018-09-10)",
+        "bug-fixes-47": "Bug fixes",
+        "5-7-2-2018-08-24": "5.7.2 (2018-08-24)",
+        "bug-fixes-48": "Bug fixes",
+        "5-7-0-2018-06-15": "5.7.0 (2018-06-15)",
+        "new-features-24": "New features",
+        "5-6-0-2018-05-31": "5.6.0 (2018-05-31)",
+        "new-features-25": "New features",
+        "5-5-3-2018-03-08": "5.5.3 (2018-03-08)",
+        "bug-fixes-49": "Bug fixes",
+        "5-5-2-2018-03-08": "5.5.2 (2018-03-08)",
+        "bug-fixes-50": "Bug fixes",
+        "5-5-1-2018-03-06": "5.5.1 (2018-03-06)",
+        "bug-fixes-51": "Bug fixes",
+        "5-5-0-2018-02-27": "5.5.0 (2018-02-27)",
+        "new-features-26": "New features",
+        "5-4-0-2018-02-01": "5.4.0 (2018-02-01)",
+        "bug-fixes-52": "Bug fixes",
+        "new-features-27": "New features",
+        "5-3-0-2017-12-28": "5.3.0 (2017-12-28)",
+        "bug-fixes-53": "Bug fixes",
+        "new-features-28": "New features",
+        "5-2-1-2017-10-30": "5.2.1 (2017-10-30)",
+        "bug-fixes-54": "Bug fixes",
+        "5-2-0-2017-10-30": "5.2.0 (2017-10-30)",
+        "bug-fixes-55": "Bug fixes",
+        "new-features-29": "New features",
+        "5-1-2-2017-09-04": "5.1.2 (2017-09-04)",
+        "bug-fixes-56": "Bug fixes",
+        "5-1-1-2017-07-06": "5.1.1 (2017-07-06)",
+        "bug-fixes-57": "Bug fixes",
+        "5-1-0-2017-07-05": "5.1.0 (2017-07-05)",
+        "bug-fixes-58": "Bug fixes",
+        "new-features-30": "New features",
+        "5-0-3-2017-04-01": "5.0.3 (2017-04-01)",
+        "bug-fixes-59": "Bug fixes",
+        "5-0-2-2017-03-30": "5.0.2 (2017-03-30)",
+        "bug-fixes-60": "Bug fixes",
+        "5-0-0-2017-03-28": "5.0.0 (2017-03-28)",
+        "bug-fixes-61": "Bug fixes",
+        "breaking-changes-4": "Breaking changes",
+        "4-0-11-2017-02-07": "4.0.11 (2017-02-07)",
+        "bug-fixes-62": "Bug fixes",
+        "4-0-10-2017-02-07": "4.0.10 (2017-02-07)",
+        "bug-fixes-63": "Bug fixes",
+        "4-0-9-2017-02-06": "4.0.9 (2017-02-06)",
+        "bug-fixes-64": "Bug fixes",
+        "4-0-8-2017-02-03": "4.0.8 (2017-02-03)",
+        "bug-fixes-65": "Bug fixes",
+        "4-0-7-2017-02-02": "4.0.7 (2017-02-02)",
+        "bug-fixes-66": "Bug fixes",
+        "4-0-6-2017-02-02": "4.0.6 (2017-02-02)",
+        "bug-fixes-67": "Bug fixes",
+        "4-0-5-2017-02-02": "4.0.5 (2017-02-02)",
+        "bug-fixes-68": "Bug fixes",
+        "4-0-4-2016-12-19": "4.0.4 (2016-12-19)",
+        "bug-fixes-69": "Bug fixes",
+        "4-0-3-2016-08-16": "4.0.3 (2016-08-16)",
+        "bug-fixes-70": "Bug fixes",
+        "4-0-2-2016-08-11": "4.0.2 (2016-08-11)",
+        "bug-fixes-71": "Bug fixes",
+        "4-0-1-2016-08-08": "4.0.1 (2016-08-08)",
+        "bug-fixes-72": "Bug fixes",
+        "4-0-0-2016-08-07": "4.0.0 (2016-08-07)",
+        "breaking-changes-5": "Breaking changes",
+        "bug-fixes-73": "Bug fixes",
+        "new-features-31": "New features",
+        "3-3-0-2016-07-25": "3.3.0 (2016-07-25)",
+        "bug-fixes-74": "Bug fixes",
+        "new-features-32": "New features",
+        "3-2-0-2016-06-07": "3.2.0 (2016-06-07)",
+        "bug-fixes-75": "Bug fixes",
+        "new-features-33": "New features",
+        "3-1-0-2016-04-18": "3.1.0 (2016-04-18)",
+        "bug-fixes-76": "Bug fixes",
+        "3-0-4-2016-02-25": "3.0.4 (2016-02-25)",
+        "fixes": "Fixes",
+        "3-0-2-2016-02-10": "3.0.2 (2016-02-10)",
+        "fixes-2": "Fixes",
+        "3-0-0-2016-02-10": "3.0.0 (2016-02-10)",
+        "breaking-changes-6": "Breaking changes",
+        "fixes-3": "Fixes",
+        "new-features-34": "New features",
+        "2-7-0-2016-01-04": "2.7.0 (2016-01-04)",
+        "fixes-4": "Fixes",
+        "2-6-2-2015-11-10": "2.6.2 (2015-11-10)",
+        "fixes-5": "Fixes",
+        "2-6-0-2015-11-09": "2.6.0 (2015-11-09)",
+        "fixes-6": "Fixes",
+        "new-features-35": "New features",
+        "2-5-0-2015-10-27": "2.5.0 (2015-10-27)",
+        "fixes-7": "Fixes"
+      },
+      "headingKeywords": {}
+    },
+    {
+      "src": "packages/vue-components/node_modules/acorn/README.md",
+      "headings": {
+        "acorn": "Acorn",
+        "community": "Community",
+        "installation": "Installation",
+        "interface": "Interface",
+        "the-parser-class": "The Parser class",
+        "command-line-interface": "Command line interface",
+        "existing-plugins": "Existing plugins"
+      },
+      "headingKeywords": {}
+    },
+    {
+      "src": "packages/vue-components/node_modules/ansi-styles/readme.md",
+      "headings": {
+        "ansi-styles": "ansi-styles",
+        "install": "Install",
+        "usage": "Usage",
+        "api": "API",
+        "styles": "Styles",
+        "modifiers": "Modifiers",
+        "colors": "Colors",
+        "background-colors": "Background colors",
+        "advanced-usage": "Advanced usage",
+        "256-16-million-truecolor-support": "256 / 16 million (TrueColor) support",
+        "related": "Related",
+        "maintainers": "Maintainers",
+        "for-enterprise": "For enterprise"
+      },
+      "headingKeywords": {}
+    },
+    {
+      "src": "packages/vue-components/node_modules/babel-jest/README.md",
+      "headings": {
+        "babel-jest": "babel-jest",
+        "usage": "Usage",
+        "setup": "Setup"
+      },
+      "headingKeywords": {}
+    },
+    {
+      "src": "packages/vue-components/node_modules/babel-plugin-jest-hoist/README.md",
+      "headings": {
+        "babel-plugin-jest-hoist": "babel-plugin-jest-hoist",
+        "installation": "Installation",
+        "usage": "Usage",
+        "via-babel-config-js-recommended": "Via babel.config.js (Recommended)",
+        "via-cli": "Via CLI",
+        "via-node-api": "Via Node API"
+      },
+      "headingKeywords": {}
+    },
+    {
+      "src": "packages/vue-components/node_modules/babel-preset-jest/README.md",
+      "headings": {
+        "babel-preset-jest": "babel-preset-jest",
+        "install": "Install",
+        "usage": "Usage",
+        "via-babel-config-js-recommended": "Via babel.config.js (Recommended)",
+        "via-cli": "Via CLI",
+        "via-node-api": "Via Node API"
+      },
+      "headingKeywords": {}
+    },
+    {
+      "src": "packages/vue-components/node_modules/camelcase/readme.md",
+      "headings": {
+        "camelcase": "camelcase",
+        "install": "Install",
+        "usage": "Usage",
+        "api": "API",
+        "camelcase-input-options": "camelCase(input, options?)",
+        "camelcase-for-enterprise": "camelcase for enterprise",
+        "related": "Related"
+      },
+      "headingKeywords": {}
+    },
+    {
+      "src": "packages/vue-components/node_modules/cliui/CHANGELOG.md",
+      "headings": {
+        "change-log": "Change Log",
+        "8-0-1-2022-10-01": "8.0.1 (2022-10-01)",
+        "bug-fixes": "Bug Fixes",
+        "8-0-0-2022-09-30": "8.0.0 (2022-09-30)",
+        "breaking-changes": "⚠ BREAKING CHANGES",
+        "bug-fixes-2": "Bug Fixes",
+        "7-0-4-2020-11-08": "7.0.4 (2020-11-08)",
+        "bug-fixes-3": "Bug Fixes",
+        "7-0-3-2020-10-16": "7.0.3 (2020-10-16)",
+        "bug-fixes-4": "Bug Fixes",
+        "7-0-2-2020-10-14": "7.0.2 (2020-10-14)",
+        "bug-fixes-5": "Bug Fixes",
+        "7-0-1-2020-08-16": "7.0.1 (2020-08-16)",
+        "bug-fixes-6": "Bug Fixes",
+        "7-0-0-2020-08-16": "7.0.0 (2020-08-16)",
+        "breaking-changes-2": "⚠ BREAKING CHANGES",
+        "build-system": "Build System",
+        "code-refactoring": "Code Refactoring",
+        "6-0-0-2019-11-10": "6.0.0 (2019-11-10)",
+        "breaking-changes-3": "⚠ BREAKING CHANGES",
+        "code-refactoring-2": "Code Refactoring",
+        "5-0-0-2019-04-10": "5.0.0 (2019-04-10)",
+        "bug-fixes-7": "Bug Fixes",
+        "breaking-changes-4": "BREAKING CHANGES",
+        "4-1-0-2018-04-23": "4.1.0 (2018-04-23)",
+        "features": "Features",
+        "4-0-0-2017-12-18": "4.0.0 (2017-12-18)",
+        "bug-fixes-8": "Bug Fixes",
+        "chores": "Chores",
+        "features-2": "Features",
+        "breaking-changes-5": "BREAKING CHANGES",
+        "3-2-0-2016-04-11": "3.2.0 (2016-04-11)",
+        "bug-fixes-9": "Bug Fixes",
+        "features-3": "Features"
+      },
+      "headingKeywords": {}
+    },
+    {
+      "src": "packages/vue-components/node_modules/cliui/README.md",
+      "headings": {
+        "cliui": "cliui",
+        "example": "Example",
+        "deno-esm-support": "Deno/ESM Support",
+        "layout-dsl": "Layout DSL",
+        "methods": "Methods",
+        "cliui-width-integer": "cliui({width: integer})",
+        "cliui-wrap-boolean": "cliui({wrap: boolean})",
+        "cliui-div-column-column-column": "cliui.div(column, column, column)",
+        "cliui-span-column-column-column": "cliui.span(column, column, column)",
+        "cliui-resetoutput": "cliui.resetOutput()"
+      },
+      "headingKeywords": {}
+    },
+    {
+      "src": "packages/vue-components/node_modules/color-convert/CHANGELOG.md",
+      "headings": {
+        "1-0-0-2016-01-07": "1.0.0 - 2016-01-07",
+        "0-6-0-2015-07-23": "0.6.0 - 2015-07-23",
+        "0-5-3-2015-06-02": "0.5.3 - 2015-06-02"
+      },
+      "headingKeywords": {}
+    },
+    {
+      "src": "packages/vue-components/node_modules/color-convert/README.md",
+      "headings": {
+        "color-convert": "color-convert",
+        "install": "Install",
+        "api": "API",
+        "arrays": "Arrays",
+        "routing": "Routing",
+        "contribute": "Contribute",
+        "license": "License"
+      },
+      "headingKeywords": {}
+    },
+    {
+      "src": "packages/vue-components/node_modules/color-name/README.md",
+      "headings": {},
+      "headingKeywords": {}
+    },
+    {
+      "src": "packages/vue-components/node_modules/convert-source-map/README.md",
+      "headings": {
+        "convert-source-map": "convert-source-map ",
+        "upgrading": "Upgrading",
+        "api": "API",
+        "fromobject-obj": "fromObject(obj)",
+        "fromjson-json": "fromJSON(json)",
+        "fromuri-uri": "fromURI(uri)",
+        "frombase64-base64": "fromBase64(base64)",
+        "fromcomment-comment": "fromComment(comment)",
+        "frommapfilecomment-comment-readmap": "fromMapFileComment(comment, readMap)",
+        "fromsource-source": "fromSource(source)",
+        "frommapfilesource-source-readmap": "fromMapFileSource(source, readMap)",
+        "toobject": "toObject()",
+        "tojson-space": "toJSON([space])",
+        "touri": "toURI()",
+        "tobase64": "toBase64()",
+        "tocomment-options": "toComment([options])",
+        "addproperty-key-value": "addProperty(key, value)",
+        "setproperty-key-value": "setProperty(key, value)",
+        "getproperty-key": "getProperty(key)",
+        "removecomments-src": "removeComments(src)",
+        "removemapfilecomments-src": "removeMapFileComments(src)",
+        "commentregex": "commentRegex",
+        "mapfilecommentregex": "mapFileCommentRegex",
+        "generatemapfilecomment-file-options": "generateMapFileComment(file, [options])"
+      },
+      "headingKeywords": {}
+    },
+    {
+      "src": "packages/vue-components/node_modules/data-urls/README.md",
+      "headings": {
+        "parse-data-urls": "Parse data: URLs",
+        "api": "API",
+        "decoding-the-body": "Decoding the body",
+        "advanced-functionality-parsing-from-a-url-record": "Advanced functionality: parsing from a URL record"
+      },
+      "headingKeywords": {}
+    },
+    {
+      "src": "packages/vue-components/node_modules/dedent/LICENSE.md",
+      "headings": {
+        "mit-license": "MIT License"
+      },
+      "headingKeywords": {}
+    },
+    {
+      "src": "packages/vue-components/node_modules/dedent/README.md",
+      "headings": {
+        "dedent": "dedent",
+        "usage": "Usage",
+        "options": "Options",
+        "escapespecialcharacters": "escapeSpecialCharacters",
+        "license": "License",
+        "contributors": "Contributors"
+      },
+      "headingKeywords": {}
+    },
+    {
+      "src": "packages/vue-components/node_modules/diff-sequences/README.md",
+      "headings": {
+        "diff-sequences": "diff-sequences",
+        "usage": "Usage",
+        "example-of-longest-common-subsequence": "Example of longest common subsequence",
+        "example-of-callback-functions-to-count-common-items": "Example of callback functions to count common items",
+        "example-of-callback-functions-to-find-common-items": "Example of callback functions to find common items",
+        "example-of-callback-functions-to-diff-index-intervals": "Example of callback functions to diff index intervals",
+        "example-of-callback-functions-to-emulate-diff-command": "Example of callback functions to emulate diff command",
+        "example-of-callback-functions-to-format-diff-lines": "Example of callback functions to format diff lines",
+        "example-of-callback-functions-to-find-diff-items": "Example of callback functions to find diff items"
+      },
+      "headingKeywords": {}
+    },
+    {
+      "src": "packages/vue-components/node_modules/domexception/README.md",
+      "headings": {
+        "domexception": "DOMException",
+        "apis": "APIs",
+        "domexception-module": "domexception module",
+        "domexception-webidl2js-wrapper-module": "domexception/webidl2js-wrapper module"
+      },
+      "headingKeywords": {}
+    },
+    {
+      "src": "packages/vue-components/node_modules/emittery/readme.md",
+      "headings": {
+        "install": "Install",
+        "usage": "Usage",
+        "api": "API",
+        "eventname": "eventName",
+        "isdebugenabled": "isDebugEnabled",
+        "emitter-new-emittery-options": "emitter = new Emittery(options?)",
+        "typescript": "TypeScript",
+        "emittery-mixin-emitterypropertyname-methodnames": "Emittery.mixin(emitteryPropertyName, methodNames?)",
+        "scheduling-details": "Scheduling details",
+        "debugging": "Debugging",
+        "faq": "FAQ",
+        "how-is-this-different-than-the-built-in-eventemitter-in-node-js": "How is this different than the built-in EventEmitter in Node.js?",
+        "isn-t-eventemitter-synchronous-for-a-reason": "Isn't EventEmitter synchronous for a reason?",
+        "can-you-support-multiple-arguments-for-emit": "Can you support multiple arguments for emit()?",
+        "related": "Related"
+      },
+      "headingKeywords": {}
+    },
+    {
+      "src": "packages/vue-components/node_modules/entities/readme.md",
+      "headings": {
+        "entities": "entities   ",
+        "features": "Features",
+        "how-to": "How to…",
+        "install-entities": "…install entities",
+        "use-entities": "…use entities",
+        "performance": "Performance",
+        "faq": "FAQ",
+        "acknowledgements": "Acknowledgements",
+        "security-contact-information": "Security contact information",
+        "entities-for-enterprise": "entities for enterprise"
+      },
+      "headingKeywords": {}
+    },
+    {
+      "src": "packages/vue-components/node_modules/escape-string-regexp/readme.md",
+      "headings": {
+        "escape-string-regexp": "escape-string-regexp ",
+        "install": "Install",
+        "usage": "Usage",
+        "license": "License"
+      },
+      "headingKeywords": {}
+    },
+    {
+      "src": "packages/vue-components/node_modules/expect/README.md",
+      "headings": {
+        "expect": "expect"
+      },
+      "headingKeywords": {}
+    },
+    {
+      "src": "packages/vue-components/node_modules/floating-vue/README.md",
+      "headings": {
+        "floating-vue": "Floating Vue",
+        "sponsors": "Sponsors"
+      },
+      "headingKeywords": {}
+    },
+    {
+      "src": "packages/vue-components/node_modules/form-data/CHANGELOG.md",
+      "headings": {
+        "changelog": "Changelog",
+        "v4-0-5-2025-11-17": "v4.0.5 - 2025-11-17",
+        "commits": "Commits",
+        "v4-0-4-2025-07-16": "v4.0.4 - 2025-07-16",
+        "commits-2": "Commits",
+        "v4-0-3-2025-06-05": "v4.0.3 - 2025-06-05",
+        "fixed": "Fixed",
+        "commits-3": "Commits",
+        "v4-0-2-2025-02-14": "v4.0.2 - 2025-02-14",
+        "merged": "Merged",
+        "fixed-2": "Fixed",
+        "commits-4": "Commits",
+        "v4-0-1-2024-10-10": "v4.0.1 - 2024-10-10",
+        "commits-5": "Commits",
+        "v4-0-0-2021-02-15": "v4.0.0 - 2021-02-15",
+        "merged-2": "Merged",
+        "commits-6": "Commits",
+        "v3-0-4-2025-07-16": "v3.0.4 - 2025-07-16",
+        "fixed-3": "Fixed",
+        "commits-7": "Commits",
+        "v3-0-3-2025-02-14": "v3.0.3 - 2025-02-14",
+        "merged-3": "Merged",
+        "fixed-4": "Fixed",
+        "commits-8": "Commits",
+        "v3-0-2-2024-10-10": "v3.0.2 - 2024-10-10",
+        "merged-4": "Merged",
+        "commits-9": "Commits",
+        "v3-0-1-2021-02-15": "v3.0.1 - 2021-02-15",
+        "merged-5": "Merged",
+        "commits-10": "Commits",
+        "v3-0-0-2019-11-05": "v3.0.0 - 2019-11-05",
+        "merged-6": "Merged",
+        "fixed-5": "Fixed",
+        "commits-11": "Commits",
+        "v2-5-5-2025-07-18": "v2.5.5 - 2025-07-18",
+        "commits-12": "Commits",
+        "v2-5-4-2025-07-17": "v2.5.4 - 2025-07-17",
+        "fixed-6": "Fixed",
+        "commits-13": "Commits",
+        "v2-5-3-2025-02-14": "v2.5.3 - 2025-02-14",
+        "merged-7": "Merged",
+        "fixed-7": "Fixed",
+        "commits-14": "Commits",
+        "v2-5-2-2024-10-10": "v2.5.2 - 2024-10-10",
+        "merged-8": "Merged",
+        "commits-15": "Commits",
+        "v2-5-1-2019-08-28": "v2.5.1 - 2019-08-28",
+        "merged-9": "Merged",
+        "commits-16": "Commits",
+        "v2-5-0-2019-07-03": "v2.5.0 - 2019-07-03",
+        "merged-10": "Merged",
+        "commits-17": "Commits",
+        "v2-4-0-2019-06-19": "v2.4.0 - 2019-06-19",
+        "merged-11": "Merged",
+        "commits-18": "Commits",
+        "v2-3-2-2018-02-13": "v2.3.2 - 2018-02-13",
+        "merged-12": "Merged",
+        "commits-19": "Commits",
+        "v2-3-1-2017-08-24": "v2.3.1 - 2017-08-24",
+        "commits-20": "Commits",
+        "v2-3-0-2017-08-24": "v2.3.0 - 2017-08-24",
+        "merged-13": "Merged",
+        "commits-21": "Commits",
+        "v2-2-0-2017-06-11": "v2.2.0 - 2017-06-11",
+        "merged-14": "Merged",
+        "commits-22": "Commits",
+        "v2-1-4-2017-04-08": "v2.1.4 - 2017-04-08",
+        "2-1-3-2017-04-08": "2.1.3 - 2017-04-08",
+        "v2-1-3-2017-04-08": "v2.1.3 - 2017-04-08",
+        "merged-15": "Merged",
+        "v2-1-2-2016-11-07": "v2.1.2 - 2016-11-07",
+        "merged-16": "Merged",
+        "commits-23": "Commits",
+        "v2-1-1-2016-10-03": "v2.1.1 - 2016-10-03",
+        "merged-17": "Merged",
+        "commits-24": "Commits",
+        "v2-1-0-2016-09-25": "v2.1.0 - 2016-09-25",
+        "merged-18": "Merged",
+        "commits-25": "Commits",
+        "v2-0-0-2016-09-16": "v2.0.0 - 2016-09-16",
+        "merged-19": "Merged",
+        "commits-26": "Commits",
+        "v1-0-0-2016-08-26": "v1.0.0 - 2016-08-26",
+        "merged-20": "Merged",
+        "commits-27": "Commits",
+        "v1-0-0-rc4-2016-03-15": "v1.0.0-rc4 - 2016-03-15",
+        "merged-21": "Merged",
+        "commits-28": "Commits",
+        "v1-0-0-rc3-2015-07-29": "v1.0.0-rc3 - 2015-07-29",
+        "merged-22": "Merged",
+        "commits-29": "Commits",
+        "v1-0-0-rc2-2015-07-21": "v1.0.0-rc2 - 2015-07-21",
+        "merged-23": "Merged",
+        "commits-30": "Commits",
+        "v1-0-0-rc1-2015-06-13": "v1.0.0-rc1 - 2015-06-13",
+        "merged-24": "Merged",
+        "commits-31": "Commits",
+        "0-2-2014-12-06": "0.2 - 2014-12-06",
+        "merged-25": "Merged",
+        "0-1-4-2014-06-23": "0.1.4 - 2014-06-23",
+        "merged-26": "Merged",
+        "0-1-3-2014-06-17": "0.1.3 - 2014-06-17",
+        "merged-27": "Merged",
+        "commits-32": "Commits",
+        "0-1-2-2013-10-02": "0.1.2 - 2013-10-02",
+        "merged-28": "Merged",
+        "commits-33": "Commits",
+        "0-1-1-2013-08-21": "0.1.1 - 2013-08-21",
+        "merged-29": "Merged",
+        "commits-34": "Commits",
+        "0-1-0-2013-07-08": "0.1.0 - 2013-07-08",
+        "merged-30": "Merged",
+        "commits-35": "Commits",
+        "0-0-10-2013-05-08": "0.0.10 - 2013-05-08",
+        "commits-36": "Commits",
+        "0-0-9-2013-04-29": "0.0.9 - 2013-04-29",
+        "merged-31": "Merged",
+        "fixed-8": "Fixed",
+        "commits-37": "Commits"
+      },
+      "headingKeywords": {}
+    },
+    {
+      "src": "packages/vue-components/node_modules/form-data/README.md",
+      "headings": {
+        "form-data": "Form-Data  ",
+        "install": "Install",
+        "usage": "Usage",
+        "custom-options": "Custom options",
+        "alternative-submission-methods": "Alternative submission methods",
+        "methods": "Methods",
+        "integration-with-other-libraries": "Integration with other libraries",
+        "notes": "Notes",
+        "license": "License"
+      },
+      "headingKeywords": {}
+    },
+    {
+      "src": "packages/vue-components/node_modules/html-encoding-sniffer/README.md",
+      "headings": {
+        "determine-the-encoding-of-a-html-byte-stream": "Determine the Encoding of a HTML Byte Stream",
+        "options": "Options",
+        "credits": "Credits"
+      },
+      "headingKeywords": {}
+    },
+    {
+      "src": "packages/vue-components/node_modules/http-proxy-agent/README.md",
+      "headings": {
+        "http-proxy-agent": "http-proxy-agent",
+        "an-http-s-proxy-http-agent-implementation-for-http": "An HTTP(s) proxy http.Agent implementation for HTTP",
+        "installation": "Installation",
+        "example": "Example",
+        "license": "License"
+      },
+      "headingKeywords": {}
+    },
+    {
+      "src": "packages/vue-components/node_modules/iconv-lite/Changelog.md",
+      "headings": {
+        "0-6-3-2021-05-23": "0.6.3 / 2021-05-23",
+        "0-6-2-2020-07-08": "0.6.2 / 2020-07-08",
+        "0-6-1-2020-06-28": "0.6.1 / 2020-06-28",
+        "0-6-0-2020-06-08": "0.6.0 / 2020-06-08",
+        "0-5-2-2020-06-08": "0.5.2 / 2020-06-08",
+        "0-5-1-2020-01-18": "0.5.1 / 2020-01-18",
+        "0-5-0-2019-06-26": "0.5.0 / 2019-06-26",
+        "0-4-24-2018-08-22": "0.4.24 / 2018-08-22",
+        "0-4-23-2018-05-07": "0.4.23 / 2018-05-07",
+        "0-4-22-2018-05-05": "0.4.22 / 2018-05-05",
+        "0-4-21-2018-04-06": "0.4.21 / 2018-04-06",
+        "0-4-20-2018-04-06": "0.4.20 / 2018-04-06",
+        "0-4-19-2017-09-09": "0.4.19 / 2017-09-09",
+        "0-4-18-2017-06-13": "0.4.18 / 2017-06-13",
+        "0-4-17-2017-04-22": "0.4.17 / 2017-04-22",
+        "0-4-16-2017-04-22": "0.4.16 / 2017-04-22",
+        "0-4-15-2016-11-21": "0.4.15 / 2016-11-21",
+        "0-4-14-2016-11-20": "0.4.14 / 2016-11-20",
+        "0-4-13-2015-10-01": "0.4.13 / 2015-10-01",
+        "0-4-12-2015-09-26": "0.4.12 / 2015-09-26",
+        "0-4-11-2015-07-03": "0.4.11 / 2015-07-03",
+        "0-4-10-2015-05-26": "0.4.10 / 2015-05-26",
+        "0-4-9-2015-05-24": "0.4.9 / 2015-05-24",
+        "0-4-8-2015-04-14": "0.4.8 / 2015-04-14",
+        "0-4-7-2015-02-05": "0.4.7 / 2015-02-05",
+        "0-4-6-2015-01-12": "0.4.6 / 2015-01-12",
+        "0-4-5-2014-11-20": "0.4.5 / 2014-11-20",
+        "0-4-4-2014-07-16": "0.4.4 / 2014-07-16",
+        "0-4-3-2014-06-14": "0.4.3 / 2014-06-14",
+        "0-4-2-2014-06-12": "0.4.2 / 2014-06-12",
+        "0-4-1-2014-06-11": "0.4.1 / 2014-06-11",
+        "0-4-0-2014-06-10": "0.4.0 / 2014-06-10"
+      },
+      "headingKeywords": {}
+    },
+    {
+      "src": "packages/vue-components/node_modules/iconv-lite/README.md",
+      "headings": {
+        "iconv-lite-pure-js-character-encoding-conversion": "iconv-lite: Pure JS character encoding conversion",
+        "usage": "Usage",
+        "basic-api": "Basic API",
+        "streaming-api": "Streaming API",
+        "supported-encodings": "Supported encodings",
+        "encoding-decoding-speed": "Encoding/decoding speed",
+        "bom-handling": "BOM handling",
+        "utf-16-encodings": "UTF-16 Encodings",
+        "utf-32-encodings": "UTF-32 Encodings",
+        "other-notes": "Other notes",
+        "testing": "Testing"
+      },
+      "headingKeywords": {}
+    },
+    {
+      "src": "packages/vue-components/node_modules/istanbul-lib-instrument/CHANGELOG.md",
+      "headings": {
+        "change-log": "Change Log",
+        "6-0-3-2024-06-30": "6.0.3 (2024-06-30)",
+        "bug-fixes": "Bug Fixes",
+        "6-0-2-2024-02-19": "6.0.2 (2024-02-19)",
+        "bug-fixes-2": "Bug Fixes",
+        "6-0-1-2023-10-04": "6.0.1 (2023-10-04)",
+        "bug-fixes-3": "Bug Fixes",
+        "6-0-0-2023-07-25": "6.0.0 (2023-07-25)",
+        "breaking-changes": "⚠ BREAKING CHANGES",
+        "bug-fixes-4": "Bug Fixes",
+        "5-2-1-2022-10-05": "5.2.1 (2022-10-05)",
+        "bug-fixes-5": "Bug Fixes",
+        "5-2-0-2022-02-21": "5.2.0 (2022-02-21)",
+        "features": "Features",
+        "5-1-0-2021-10-27": "5.1.0 (2021-10-27)",
+        "features-2": "Features",
+        "5-0-4-2021-10-16": "5.0.4 (2021-10-16)",
+        "bug-fixes-6": "Bug Fixes",
+        "5-0-3-2021-10-06": "5.0.3 (2021-10-06)",
+        "bug-fixes-7": "Bug Fixes",
+        "5-0-2-2021-09-13": "5.0.2 (2021-09-13)",
+        "bug-fixes-8": "Bug Fixes",
+        "5-0-1-2021-09-13": "5.0.1 (2021-09-13)",
+        "bug-fixes-9": "Bug Fixes",
+        "5-0-0-2021-09-13": "5.0.0 (2021-09-13)",
+        "breaking-changes-2": "⚠ BREAKING CHANGES",
+        "code-refactoring": "Code Refactoring",
+        "4-0-3-2020-05-09": "4.0.3 (2020-05-09)",
+        "bug-fixes-10": "Bug Fixes",
+        "4-0-2-2020-05-06": "4.0.2 (2020-05-06)",
+        "bug-fixes-11": "Bug Fixes",
+        "4-0-1-2020-02-03": "4.0.1 (2020-02-03)",
+        "bug-fixes-12": "Bug Fixes",
+        "4-0-0-2019-12-20": "4.0.0 (2019-12-20)",
+        "4-0-0-alpha-3-2019-12-07": "4.0.0-alpha.3 (2019-12-07)",
+        "4-0-0-alpha-2-2019-11-01": "4.0.0-alpha.2 (2019-11-01)",
+        "bug-fixes-13": "Bug Fixes",
+        "4-0-0-alpha-1-2019-10-06": "4.0.0-alpha.1 (2019-10-06)",
+        "bug-fixes-14": "Bug Fixes",
+        "features-3": "Features",
+        "breaking-changes-3": "BREAKING CHANGES",
+        "4-0-0-alpha-0-2019-06-19": "4.0.0-alpha.0 (2019-06-19)",
+        "features-4": "Features",
+        "breaking-changes-4": "BREAKING CHANGES",
+        "3-3-0-2019-04-24": "3.3.0 (2019-04-24)",
+        "features-5": "Features",
+        "3-2-0-2019-04-09": "3.2.0 (2019-04-09)",
+        "features-6": "Features",
+        "3-1-2-2019-04-03": "3.1.2 (2019-04-03)",
+        "bug-fixes-15": "Bug Fixes",
+        "3-1-1-2019-03-12": "3.1.1 (2019-03-12)",
+        "bug-fixes-16": "Bug Fixes",
+        "3-1-0-2019-01-26": "3.1.0 (2019-01-26)",
+        "features-7": "Features",
+        "3-0-1-2018-12-25": "3.0.1 (2018-12-25)",
+        "3-0-0-2018-09-06": "3.0.0 (2018-09-06)",
+        "chores": "Chores",
+        "features-8": "Features",
+        "breaking-changes-5": "BREAKING CHANGES",
+        "2-3-2-2018-07-24": "2.3.2 (2018-07-24)",
+        "2-3-1-2018-07-07": "2.3.1 (2018-07-07)",
+        "bug-fixes-17": "Bug Fixes",
+        "2-3-0-2018-06-27": "2.3.0 (2018-06-27)",
+        "features-9": "Features",
+        "2-2-1-2018-06-26": "2.2.1 (2018-06-26)",
+        "bug-fixes-18": "Bug Fixes",
+        "2-2-0-2018-06-06": "2.2.0 (2018-06-06)",
+        "features-10": "Features",
+        "2-1-0-2018-05-31": "2.1.0 (2018-05-31)",
+        "features-11": "Features",
+        "2-0-2-2018-05-31": "2.0.2 (2018-05-31)",
+        "2-0-1-2018-05-31": "2.0.1 (2018-05-31)",
+        "bug-fixes-19": "Bug Fixes",
+        "2-0-0-2018-05-31": "2.0.0 (2018-05-31)",
+        "bug-fixes-20": "Bug Fixes",
+        "chores-2": "Chores",
+        "breaking-changes-6": "BREAKING CHANGES",
+        "1-10-1-2018-03-09": "1.10.1 (2018-03-09)",
+        "bug-fixes-21": "Bug Fixes",
+        "1-10-0-2018-03-04": "1.10.0 (2018-03-04)",
+        "features-12": "Features",
+        "1-9-2-2018-02-13": "1.9.2 (2018-02-13)",
+        "bug-fixes-22": "Bug Fixes",
+        "1-9-1-2017-10-22": "1.9.1 (2017-10-22)",
+        "bug-fixes-23": "Bug Fixes",
+        "1-9-0-2017-10-21": "1.9.0 (2017-10-21)",
+        "bug-fixes-24": "Bug Fixes",
+        "features-13": "Features",
+        "1-8-0-2017-09-05": "1.8.0 (2017-09-05)",
+        "features-14": "Features",
+        "1-7-5-2017-08-23": "1.7.5 (2017-08-23)",
+        "bug-fixes-25": "Bug Fixes",
+        "1-7-4-2017-07-16": "1.7.4 (2017-07-16)",
+        "bug-fixes-26": "Bug Fixes",
+        "1-7-3-2017-06-25": "1.7.3 (2017-06-25)",
+        "1-7-2-2017-05-27": "1.7.2 (2017-05-27)",
+        "bug-fixes-27": "Bug Fixes",
+        "1-7-1-2017-04-29": "1.7.1 (2017-04-29)",
+        "bug-fixes-28": "Bug Fixes",
+        "1-7-0-2017-03-27": "1.7.0 (2017-03-27)",
+        "features-15": "Features",
+        "1-6-2-2017-03-22": "1.6.2 (2017-03-22)",
+        "bug-fixes-29": "Bug Fixes",
+        "1-6-1-2017-03-21": "1.6.1 (2017-03-21)",
+        "1-6-0-2017-03-21": "1.6.0 (2017-03-21)",
+        "features-16": "Features",
+        "1-4-2-2017-01-04": "1.4.2 (2017-01-04)",
+        "bug-fixes-30": "Bug Fixes",
+        "1-4-1-2017-01-04": "1.4.1 (2017-01-04)",
+        "bug-fixes-31": "Bug Fixes",
+        "1-4-0-2017-01-02": "1.4.0 (2017-01-02)",
+        "features-17": "Features",
+        "1-3-1-2016-12-27": "1.3.1 (2016-12-27)",
+        "bug-fixes-32": "Bug Fixes",
+        "1-3-0-2016-11-10": "1.3.0 (2016-11-10)",
+        "features-18": "Features",
+        "1-2-0-2016-10-25": "1.2.0 (2016-10-25)",
+        "features-19": "Features",
+        "1-1-4-2016-10-17": "1.1.4 (2016-10-17)",
+        "bug-fixes-33": "Bug Fixes",
+        "1-1-3-2016-09-13": "1.1.3 (2016-09-13)",
+        "performance-improvements": "Performance Improvements",
+        "1-1-2-2016-09-08": "1.1.2 (2016-09-08)",
+        "performance-improvements-2": "Performance Improvements",
+        "1-1-1-2016-08-30": "1.1.1 (2016-08-30)",
+        "bug-fixes-34": "Bug Fixes",
+        "1-1-0-2016-08-11": "1.1.0 (2016-08-11)",
+        "bug-fixes-35": "Bug Fixes",
+        "1-1-0-alpha-4-2016-07-20": "1.1.0-alpha.4 (2016-07-20)",
+        "bug-fixes-36": "Bug Fixes"
+      },
+      "headingKeywords": {}
+    },
+    {
+      "src": "packages/vue-components/node_modules/istanbul-lib-instrument/README.md",
+      "headings": {
+        "istanbul-lib-instrument": "istanbul-lib-instrument"
+      },
+      "headingKeywords": {}
+    },
+    {
+      "src": "packages/vue-components/node_modules/jest-changed-files/README.md",
+      "headings": {
+        "jest-changed-files": "jest-changed-files",
+        "install": "Install",
+        "api": "API",
+        "getchangedfilesforroots-roots-arraystring-options-options-promisechangedfiles": "getChangedFilesForRoots(roots: Array&lt;string&gt;, options: Options): Promise&lt;ChangedFiles&gt;",
+        "returns": "Returns",
+        "findrepos-roots-array-promise": "findRepos(roots: Array): Promise",
+        "returns-2": "Returns",
+        "usage": "Usage"
+      },
+      "headingKeywords": {}
+    },
+    {
+      "src": "packages/vue-components/node_modules/jest-circus/README.md",
+      "headings": {
+        "jest-circus-the-next-gen-test-runner-for-jest": "\n  \n  \n  jest-circus\n  The next-gen test runner for Jest\n",
+        "overview": "Overview",
+        "installation": "Installation",
+        "configure": "Configure"
+      },
+      "headingKeywords": {}
+    },
+    {
+      "src": "packages/vue-components/node_modules/jest-cli/README.md",
+      "headings": {
+        "jest": "Jest"
+      },
+      "headingKeywords": {}
+    },
+    {
+      "src": "packages/vue-components/node_modules/jest-diff/README.md",
+      "headings": {
+        "jest-diff": "jest-diff",
+        "installation": "Installation",
+        "usage-of-diff": "Usage of diff()",
+        "example-of-diff": "Example of diff()",
+        "edge-cases-of-diff": "Edge cases of diff()",
+        "usage-of-diffstringsunified": "Usage of diffStringsUnified",
+        "example-of-diffstringsunified": "Example of diffStringsUnified",
+        "performance-of-diffstringsunified": "Performance of diffStringsUnified",
+        "usage-of-difflinesunified": "Usage of diffLinesUnified",
+        "example-of-difflinesunified": "Example of diffLinesUnified",
+        "edge-cases-of-difflinesunified-or-diffstringsunified": "Edge cases of diffLinesUnified or diffStringsUnified",
+        "usage-of-difflinesunified2": "Usage of diffLinesUnified2",
+        "example-of-difflinesunified2": "Example of diffLinesUnified2",
+        "usage-of-diffstringsraw": "Usage of diffStringsRaw",
+        "example-of-diffstringsraw-with-cleanup": "Example of diffStringsRaw with cleanup",
+        "example-of-diffstringsraw-without-cleanup": "Example of diffStringsRaw without cleanup",
+        "advanced-import-for-diffstringsraw": "Advanced import for diffStringsRaw",
+        "usage-of-difflinesraw": "Usage of diffLinesRaw",
+        "example-of-difflinesraw": "Example of diffLinesRaw",
+        "edge-case-of-difflinesraw": "Edge case of diffLinesRaw",
+        "example-of-split-method": "Example of split method",
+        "example-of-splitlines0-function": "Example of splitLines0 function",
+        "options": "Options",
+        "properties-of-options-object": "Properties of options object",
+        "example-of-options-for-labels": "Example of options for labels",
+        "example-of-options-for-colors-of-changed-lines": "Example of options for colors of changed lines",
+        "example-of-option-for-color-of-changed-substrings": "Example of option for color of changed substrings",
+        "example-of-option-to-format-trailing-spaces": "Example of option to format trailing spaces",
+        "example-of-options-for-no-colors": "Example of options for no colors",
+        "example-of-options-for-indicators": "Example of options for indicators",
+        "example-of-options-to-limit-common-lines": "Example of options to limit common lines",
+        "example-of-option-for-color-of-patch-marks": "Example of option for color of patch marks",
+        "example-of-option-to-include-change-counts": "Example of option to include change counts",
+        "example-of-option-to-omit-annotation-lines": "Example of option to omit annotation lines",
+        "example-of-option-for-empty-first-or-last-lines": "Example of option for empty first or last lines",
+        "example-of-option-for-sorting-object-keys": "Example of option for sorting object keys"
+      },
+      "headingKeywords": {}
+    },
+    {
+      "src": "packages/vue-components/node_modules/jest-docblock/README.md",
+      "headings": {
+        "jest-docblock": "jest-docblock",
+        "installation": "Installation",
+        "usage": "Usage",
+        "api-documentation": "API Documentation",
+        "extract-contents-string-string": "extract(contents: string): string",
+        "strip-contents-string-string": "strip(contents: string): string",
+        "parse-docblock-string-key-string-string-string": "parse(docblock: string): {[key: string]: string | string[] }",
+        "parsewithcomments-docblock-string-comments-string-pragmas-key-string-string-string": "parseWithComments(docblock: string): { comments: string, pragmas: {[key: string]: string | string[]} }",
+        "print-comments-string-pragmas-key-string-string-string-string": "print({ comments?: string, pragmas?: {[key: string]: string | string[]} }): string"
+      },
+      "headingKeywords": {}
+    },
+    {
+      "src": "packages/vue-components/node_modules/jest-each/README.md",
+      "headings": {
+        "jest-each": "jest-each",
+        "features": "Features",
+        "demo": "Demo",
+        "installation": "Installation",
+        "importing": "Importing",
+        "array-of-rows": "Array of rows",
+        "api": "API",
+        "usage": "Usage",
+        "tagged-template-literal-of-rows": "Tagged Template Literal of rows",
+        "api-2": "API",
+        "usage-2": "Usage",
+        "license": "License"
+      },
+      "headingKeywords": {}
+    },
+    {
+      "src": "packages/vue-components/node_modules/jest-leak-detector/README.md",
+      "headings": {
+        "jest-leak-detector": "jest-leak-detector",
+        "example": "Example"
+      },
+      "headingKeywords": {}
+    },
+    {
+      "src": "packages/vue-components/node_modules/jest-matcher-utils/README.md",
+      "headings": {
+        "jest-matcher-utils": "jest-matcher-utils",
+        "installation": "Installation",
+        "exports-src-index-ts": "Exports (src/index.ts)",
+        "functions": "Functions",
+        "types": "Types",
+        "constants": "Constants"
+      },
+      "headingKeywords": {}
+    },
+    {
+      "src": "packages/vue-components/node_modules/jest-mock/README.md",
+      "headings": {
+        "jest-mock": "jest-mock",
+        "api": "API",
+        "constructor-global": "constructor(global)",
+        "generatefrommetadata-metadata": "generateFromMetadata(metadata)",
+        "getmetadata-component": "getMetadata(component)",
+        "fn-implementation": "fn(implementation?)"
+      },
+      "headingKeywords": {}
+    },
+    {
+      "src": "packages/vue-components/node_modules/jest-util/Readme.md",
+      "headings": {
+        "jest-utils": "@jest/utils",
+        "errorwithstack": "ErrorWithStack",
+        "clearline": "clearLine",
+        "convertdescriptortostring": "convertDescriptorToString",
+        "createdirectory": "createDirectory",
+        "deepcycliccopy": "deepCyclicCopy",
+        "formattime": "formatTime",
+        "globstomatcher": "globsToMatcher",
+        "installcommonglobals": "installCommonGlobals",
+        "interoprequiredefault": "interopRequireDefault",
+        "invariant": "invariant",
+        "isinteractive": "isInteractive",
+        "isnonnullable": "isNonNullable",
+        "ispromise": "isPromise",
+        "pluralize": "pluralize",
+        "prerunmessage": "preRunMessage",
+        "replacepathsepforglob": "replacePathSepForGlob",
+        "requireorimportmodule": "requireOrImportModule",
+        "setglobal": "setGlobal",
+        "specialchars": "specialChars",
+        "testpathpatterntoregexp": "testPathPatternToRegExp",
+        "tryrealpath": "tryRealpath"
+      },
+      "headingKeywords": {}
+    },
+    {
+      "src": "packages/vue-components/node_modules/jest-validate/README.md",
+      "headings": {
+        "jest-validate": "jest-validate",
+        "usage": "Usage",
+        "api": "API",
+        "options": "Options",
+        "exampleconfig-syntax": "exampleConfig syntax",
+        "examples": "Examples",
+        "example-validating-multiple-types": "Example validating multiple types",
+        "example-validating-cli-arguments": "Example validating CLI arguments"
+      },
+      "headingKeywords": {}
+    },
+    {
+      "src": "packages/vue-components/node_modules/jest-worker/README.md",
+      "headings": {
+        "jest-worker": "jest-worker",
+        "install": "Install",
+        "example": "Example",
+        "file-parent-js": "File parent.js",
+        "file-worker-js": "File worker.js",
+        "experimental-worker": "Experimental worker",
+        "api": "API",
+        "workerpath-string-url-required": "workerPath: string | URL (required)",
+        "options-object-optional": "options: Object (optional)",
+        "jestworker": "JestWorker",
+        "methods": "Methods",
+        "worker-ids": "Worker IDs",
+        "setting-up-and-tearing-down-the-child-process": "Setting up and tearing down the child process",
+        "more-examples": "More examples",
+        "standard-usage": "Standard usage",
+        "file-parent-js-2": "File parent.js",
+        "file-worker-js-2": "File worker.js",
+        "bound-worker-usage": "Bound worker usage:",
+        "file-parent-js-3": "File parent.js",
+        "file-worker-js-3": "File worker.js"
+      },
+      "headingKeywords": {}
+    },
+    {
+      "src": "packages/vue-components/node_modules/jest/README.md",
+      "headings": {
+        "jest": "Jest"
+      },
+      "headingKeywords": {}
+    },
+    {
+      "src": "packages/vue-components/node_modules/jsdom/README.md",
+      "headings": {
+        "jsdom": "\n    \n    jsdom\n",
+        "basic-usage": "Basic usage",
+        "customizing-jsdom": "Customizing jsdom",
+        "simple-options": "Simple options",
+        "executing-scripts": "Executing scripts",
+        "pretending-to-be-a-visual-browser": "Pretending to be a visual browser",
+        "loading-subresources": "Loading subresources",
+        "virtual-consoles": "Virtual consoles",
+        "cookie-jars": "Cookie jars",
+        "intervening-before-parsing": "Intervening before parsing",
+        "jsdom-object-api": "JSDOM object API",
+        "properties": "Properties",
+        "serializing-the-document-with-serialize": "Serializing the document with serialize()",
+        "getting-the-source-location-of-a-node-with-nodelocation-node": "Getting the source location of a node with nodeLocation(node)",
+        "interfacing-with-the-node-js-vm-module-using-getinternalvmcontext": "Interfacing with the Node.js vm module using getInternalVMContext()",
+        "reconfiguring-the-jsdom-with-reconfigure-settings": "Reconfiguring the jsdom with reconfigure(settings)",
+        "convenience-apis": "Convenience APIs",
+        "fromurl": "fromURL()",
+        "fromfile": "fromFile()",
+        "fragment": "fragment()",
+        "other-noteworthy-features": "Other noteworthy features",
+        "canvas-support": "Canvas support",
+        "encoding-sniffing": "Encoding sniffing",
+        "closing-down-a-jsdom": "Closing down a jsdom",
+        "running-jsdom-inside-a-web-browser": "Running jsdom inside a web browser",
+        "debugging-the-dom-using-chrome-devtools": "Debugging the DOM using Chrome DevTools",
+        "caveats": "Caveats",
+        "asynchronous-script-loading": "Asynchronous script loading",
+        "unimplemented-parts-of-the-web-platform": "Unimplemented parts of the web platform",
+        "supporting-jsdom": "Supporting jsdom",
+        "getting-help": "Getting help"
+      },
+      "headingKeywords": {}
+    },
+    {
+      "src": "packages/vue-components/node_modules/p-limit/readme.md",
+      "headings": {
+        "p-limit": "p-limit",
+        "install": "Install",
+        "usage": "Usage",
+        "api": "API",
+        "plimit-concurrency": "pLimit(concurrency)",
+        "limit-fn-args": "limit(fn, ...args)",
+        "limit-activecount": "limit.activeCount",
+        "limit-pendingcount": "limit.pendingCount",
+        "limit-clearqueue": "limit.clearQueue()",
+        "faq": "FAQ",
+        "how-is-this-different-from-the-p-queue-package": "How is this different from the p-queue package?",
+        "related": "Related"
+      },
+      "headingKeywords": {}
+    },
+    {
+      "src": "packages/vue-components/node_modules/parse5/README.md",
+      "headings": {
+        "parse5": "parse5"
+      },
+      "headingKeywords": {}
+    },
+    {
+      "src": "packages/vue-components/node_modules/portal-vue/README.md",
+      "headings": {
+        "portalvue": "PortalVue",
+        "installation": "Installation",
+        "usage": "Usage",
+        "nuxt-module": "Nuxt module"
+      },
+      "headingKeywords": {}
+    },
+    {
+      "src": "packages/vue-components/node_modules/pretty-format/README.md",
+      "headings": {
+        "pretty-format": "pretty-format",
+        "installation": "Installation",
+        "usage": "Usage",
+        "usage-with-options": "Usage with options",
+        "usage-with-plugins": "Usage with plugins",
+        "usage-in-jest": "Usage in Jest",
+        "writing-plugins": "Writing plugins",
+        "test": "test",
+        "serialize": "serialize",
+        "config": "config",
+        "example-of-serialize-and-test": "Example of serialize and test",
+        "print": "print",
+        "example-of-print-and-test": "Example of print and test"
+      },
+      "headingKeywords": {}
+    },
+    {
+      "src": "packages/vue-components/node_modules/react-is/README.md",
+      "headings": {
+        "react-is": "react-is",
+        "installation": "Installation",
+        "usage": "Usage",
+        "determining-if-a-component-is-valid": "Determining if a Component is Valid",
+        "determining-an-element-s-type": "Determining an Element's Type"
+      },
+      "headingKeywords": {}
+    },
+    {
+      "src": "packages/vue-components/node_modules/resolve.exports/readme.md",
+      "headings": {
+        "resolve-exports": "resolve.exports   ",
+        "install": "Install",
+        "usage": "Usage",
+        "api": "API",
+        "resolve-pkg-entry-options": "resolve(pkg, entry?, options?)",
+        "exports-pkg-entry-options": "exports(pkg, entry?, options?)",
+        "imports-pkg-target-options": "imports(pkg, target, options?)",
+        "options": "Options",
+        "legacy-resolver": "Legacy Resolver",
+        "legacy-pkg-options": "legacy(pkg, options?)",
+        "license": "License"
+      },
+      "headingKeywords": {}
+    },
+    {
+      "src": "packages/vue-components/node_modules/saxes/README.md",
+      "headings": {
+        "saxes": "saxes",
+        "notable-differences-from-sax": "Notable Differences from Sax.",
+        "conformance": "Conformance",
+        "limitations": "Limitations",
+        "regarding-doctype-and-entity": "Regarding &lt;!DOCTYPE and &lt;!ENTITY",
+        "documentation": "Documentation",
+        "summary-usage-information": "Summary Usage Information",
+        "example": "Example",
+        "constructor-arguments": "Constructor Arguments",
+        "methods": "Methods",
+        "properties": "Properties",
+        "error-handling": "Error Handling",
+        "events": "Events",
+        "parsing-xml-fragments": "Parsing XML Fragments",
+        "performance-tips": "Performance Tips",
+        "faq": "FAQ"
+      },
+      "headingKeywords": {}
+    },
+    {
+      "src": "packages/vue-components/node_modules/source-map-support/LICENSE.md",
+      "headings": {},
+      "headingKeywords": {}
+    },
+    {
+      "src": "packages/vue-components/node_modules/source-map-support/README.md",
+      "headings": {
+        "source-map-support": "Source Map Support",
+        "installation-and-usage": "Installation and Usage",
+        "options": "Options",
+        "demos": "Demos",
+        "tests": "Tests",
+        "license": "License"
+      },
+      "headingKeywords": {}
+    },
+    {
+      "src": "packages/vue-components/node_modules/supports-color/readme.md",
+      "headings": {
+        "supports-color": "supports-color",
+        "install": "Install",
+        "usage": "Usage",
+        "api": "API",
+        "require-supports-color-supportscolor-stream-options": "require('supports-color').supportsColor(stream, options?)",
+        "info": "Info",
+        "related": "Related",
+        "maintainers": "Maintainers"
+      },
+      "headingKeywords": {}
+    },
+    {
+      "src": "packages/vue-components/node_modules/tr46/LICENSE.md",
+      "headings": {},
+      "headingKeywords": {}
+    },
+    {
+      "src": "packages/vue-components/node_modules/tr46/README.md",
+      "headings": {
+        "tr46": "tr46",
+        "installation": "Installation",
+        "api": "API",
+        "toascii-domainname-options": "toASCII(domainName[, options])",
+        "tounicode-domainname-options": "toUnicode(domainName[, options])",
+        "options": "Options",
+        "checkbidi": "checkBidi",
+        "checkhyphens": "checkHyphens",
+        "checkjoiners": "checkJoiners",
+        "processingoption": "processingOption",
+        "usestd3asciirules": "useSTD3ASCIIRules",
+        "verifydnslength": "verifyDNSLength"
+      },
+      "headingKeywords": {}
+    },
+    {
+      "src": "packages/vue-components/node_modules/v8-to-istanbul/CHANGELOG.md",
+      "headings": {
+        "changelog": "Changelog",
+        "9-3-0-2024-06-22": "9.3.0 (2024-06-22)",
+        "features": "Features",
+        "9-2-0-2023-11-22": "9.2.0 (2023-11-22)",
+        "features-2": "Features",
+        "9-1-3-2023-10-05": "9.1.3 (2023-10-05)",
+        "bug-fixes": "Bug Fixes",
+        "9-1-2-2023-10-04": "9.1.2 (2023-10-04)",
+        "bug-fixes-2": "Bug Fixes",
+        "9-1-1-2023-10-04": "9.1.1 (2023-10-04)",
+        "bug-fixes-3": "Bug Fixes",
+        "9-1-0-2023-02-14": "9.1.0 (2023-02-14)",
+        "features-3": "Features",
+        "9-0-1-2022-06-20": "9.0.1 (2022-06-20)",
+        "bug-fixes-4": "Bug Fixes",
+        "9-0-0-2022-04-20": "9.0.0 (2022-04-20)",
+        "breaking-changes": "⚠ BREAKING CHANGES",
+        "bug-fixes-5": "Bug Fixes",
+        "code-refactoring": "Code Refactoring",
+        "8-1-1-2022-01-10": "8.1.1 (2022-01-10)",
+        "bug-fixes-6": "Bug Fixes",
+        "8-1-0-2021-09-27": "8.1.0 (2021-09-27)",
+        "features-4": "Features",
+        "8-0-0-2021-06-03": "8.0.0 (2021-06-03)",
+        "breaking-changes-2": "⚠ BREAKING CHANGES",
+        "bug-fixes-7": "Bug Fixes",
+        "7-1-2-2021-05-05": "7.1.2 (2021-05-05)",
+        "bug-fixes-8": "Bug Fixes",
+        "7-1-1-2021-03-30": "7.1.1 (2021-03-30)",
+        "bug-fixes-9": "Bug Fixes",
+        "7-1-0-2020-12-22": "7.1.0 (2020-12-22)",
+        "features-5": "Features",
+        "7-0-0-2020-10-25": "7.0.0 (2020-10-25)",
+        "breaking-changes-3": "⚠ BREAKING CHANGES",
+        "bug-fixes-10": "Bug Fixes",
+        "6-0-1-2020-10-08": "6.0.1 (2020-10-08)",
+        "bug-fixes-11": "Bug Fixes",
+        "6-0-0-2020-10-08": "6.0.0 (2020-10-08)",
+        "breaking-changes-4": "⚠ BREAKING CHANGES",
+        "features-6": "Features",
+        "bug-fixes-12": "Bug Fixes",
+        "5-0-1-2020-08-07": "5.0.1 (2020-08-07)",
+        "bug-fixes-13": "Bug Fixes",
+        "5-0-0-2020-08-02": "5.0.0 (2020-08-02)",
+        "breaking-changes-5": "⚠ BREAKING CHANGES",
+        "features-7": "Features",
+        "bug-fixes-14": "Bug Fixes",
+        "build-system": "Build System",
+        "4-1-4-2020-05-06": "4.1.4 (2020-05-06)",
+        "bug-fixes-15": "Bug Fixes",
+        "4-1-3-2020-03-27": "4.1.3 (2020-03-27)",
+        "bug-fixes-16": "Bug Fixes",
+        "4-1-2-2020-02-09": "4.1.2 (2020-02-09)",
+        "bug-fixes-17": "Bug Fixes",
+        "4-1-1-2020-02-07": "4.1.1 (2020-02-07)",
+        "bug-fixes-18": "Bug Fixes",
+        "4-1-0-2020-02-06": "4.1.0 (2020-02-06)",
+        "features-8": "Features",
+        "4-0-1-2019-12-12": "4.0.1 (2019-12-12)",
+        "bug-fixes-19": "Bug Fixes",
+        "4-0-0-2019-11-23": "4.0.0 (2019-11-23)",
+        "breaking-changes-6": "⚠ BREAKING CHANGES",
+        "features-9": "Features",
+        "bug-fixes-20": "Bug Fixes",
+        "3-2-6-2019-10-24": "3.2.6 (2019-10-24)",
+        "bug-fixes-21": "Bug Fixes",
+        "3-2-5-2019-10-07": "3.2.5 (2019-10-07)",
+        "bug-fixes-22": "Bug Fixes",
+        "3-2-4-2019-10-06": "3.2.4 (2019-10-06)",
+        "3-2-3-2019-06-24": "3.2.3 (2019-06-24)",
+        "bug-fixes-23": "Bug Fixes",
+        "3-2-2-2019-06-24": "3.2.2 (2019-06-24)",
+        "bug-fixes-24": "Bug Fixes",
+        "3-2-1-2019-06-23": "3.2.1 (2019-06-23)",
+        "bug-fixes-25": "Bug Fixes",
+        "3-2-0-2019-06-23": "3.2.0 (2019-06-23)",
+        "build-system-2": "Build System",
+        "features-10": "Features",
+        "3-1-3-2019-05-11": "3.1.3 (2019-05-11)",
+        "bug-fixes-26": "Bug Fixes",
+        "3-1-2-2019-05-02": "3.1.2 (2019-05-02)",
+        "bug-fixes-27": "Bug Fixes",
+        "3-1-1-2019-05-02": "3.1.1 (2019-05-02)",
+        "bug-fixes-28": "Bug Fixes",
+        "3-1-0-2019-05-02": "3.1.0 (2019-05-02)",
+        "features-11": "Features",
+        "3-0-1-2019-05-01": "3.0.1 (2019-05-01)",
+        "bug-fixes-29": "Bug Fixes",
+        "3-0-0-2019-04-29": "3.0.0 (2019-04-29)",
+        "features-12": "Features",
+        "breaking-changes-7": "BREAKING CHANGES",
+        "2-1-0-2019-04-21": "2.1.0 (2019-04-21)",
+        "features-13": "Features",
+        "2-0-5-2019-04-18": "2.0.5 (2019-04-18)",
+        "bug-fixes-30": "Bug Fixes",
+        "2-0-4-2019-04-07": "2.0.4 (2019-04-07)",
+        "bug-fixes-31": "Bug Fixes",
+        "2-0-3-2019-04-07": "2.0.3 (2019-04-07)",
+        "2-0-2-2019-01-20": "2.0.2 (2019-01-20)",
+        "bug-fixes-32": "Bug Fixes",
+        "2-0-1-2019-01-20": "2.0.1 (2019-01-20)",
+        "bug-fixes-33": "Bug Fixes",
+        "2-0-0-2018-12-21": "2.0.0 (2018-12-21)",
+        "features-14": "Features",
+        "breaking-changes-8": "BREAKING CHANGES",
+        "1-2-1-2018-09-12": "1.2.1 (2018-09-12)",
+        "1-2-0-2017-12-05": "1.2.0 (2017-12-05)",
+        "features-15": "Features",
+        "1-1-0-2017-12-01": "1.1.0 (2017-12-01)",
+        "features-16": "Features"
+      },
+      "headingKeywords": {}
+    },
+    {
+      "src": "packages/vue-components/node_modules/v8-to-istanbul/README.md",
+      "headings": {
+        "v8-to-istanbul": "v8-to-istanbul",
+        "usage": "Usage",
+        "ignoring-uncovered-lines": "Ignoring Uncovered Lines",
+        "ignoring-the-next-line": "ignoring the next line",
+        "ignoring-the-next-n-lines": "ignoring the next N lines",
+        "ignoring-all-lines-until-told": "ignoring all lines until told",
+        "ignoring-the-same-line-as-the-comment": "ignoring the same line as the comment",
+        "testing": "Testing"
+      },
+      "headingKeywords": {}
+    },
+    {
+      "src": "packages/vue-components/node_modules/vue-resize/README.md",
+      "headings": {
+        "vue-resize": "vue-resize",
+        "sponsors": "Sponsors",
+        "installation": "Installation",
+        "module-import": "Module import",
+        "browser": "Browser",
+        "usage": "Usage",
+        "example": "Example",
+        "license": "License"
+      },
+      "headingKeywords": {}
+    },
+    {
+      "src": "packages/vue-components/node_modules/w3c-xmlserializer/LICENSE.md",
+      "headings": {
+        "the-mit-license-mit": "The MIT License (MIT)"
+      },
+      "headingKeywords": {}
+    },
+    {
+      "src": "packages/vue-components/node_modules/w3c-xmlserializer/README.md",
+      "headings": {
+        "w3c-xmlserializer": "w3c-xmlserializer",
+        "basic-usage": "Basic usage",
+        "requirewellformed-option": "requireWellFormed option"
+      },
+      "headingKeywords": {}
+    },
+    {
+      "src": "packages/vue-components/node_modules/webidl-conversions/LICENSE.md",
+      "headings": {
+        "the-bsd-2-clause-license": "The BSD 2-Clause License"
+      },
+      "headingKeywords": {}
+    },
+    {
+      "src": "packages/vue-components/node_modules/webidl-conversions/README.md",
+      "headings": {
+        "web-idl-type-conversions-on-javascript-values": "Web IDL Type Conversions on JavaScript Values",
+        "api": "API",
+        "conversions-implemented": "Conversions implemented",
+        "a-note-on-the-long-long-types": "A note on the long long types",
+        "a-note-on-buffersource-types": "A note on BufferSource types",
+        "background": "Background",
+        "don-t-use-this": "Don't use this"
+      },
+      "headingKeywords": {}
+    },
+    {
+      "src": "packages/vue-components/node_modules/whatwg-encoding/README.md",
+      "headings": {
+        "decode-according-to-the-whatwg-encoding-standard": "Decode According to the WHATWG Encoding Standard",
+        "api": "API",
+        "unsupported-encodings": "Unsupported encodings",
+        "credits": "Credits",
+        "alternatives": "Alternatives"
+      },
+      "headingKeywords": {}
+    },
+    {
+      "src": "packages/vue-components/node_modules/whatwg-mimetype/README.md",
+      "headings": {
+        "parse-serialize-and-manipulate-mime-types": "Parse, serialize, and manipulate MIME types",
+        "mimetype-api": "MIMEType API",
+        "the-parse-static-factory-method": "The parse() static factory method",
+        "properties": "Properties",
+        "methods": "Methods",
+        "mimetypeparameters-api": "MIMETypeParameters API",
+        "raw-parsing-serialization-apis": "Raw parsing/serialization APIs"
+      },
+      "headingKeywords": {}
+    },
+    {
+      "src": "packages/vue-components/node_modules/whatwg-url/README.md",
+      "headings": {
+        "specification-conformance": "Specification conformance",
+        "api": "API",
+        "the-url-and-urlsearchparams-classes": "The URL and URLSearchParams classes",
+        "low-level-url-standard-api": "Low-level URL Standard API",
+        "whatwg-url-webidl2js-wrapper-module": "whatwg-url/webidl2js-wrapper module",
+        "development-instructions": "Development instructions",
+        "supporting-whatwg-url": "Supporting whatwg-url"
+      },
+      "headingKeywords": {}
+    },
+    {
+      "src": "packages/vue-components/node_modules/write-file-atomic/LICENSE.md",
+      "headings": {},
+      "headingKeywords": {}
+    },
+    {
+      "src": "packages/vue-components/node_modules/write-file-atomic/README.md",
+      "headings": {
+        "write-file-atomic": "write-file-atomic",
+        "writefileatomic-filename-data-options-callback": "writeFileAtomic(filename, data, [options], [callback])",
+        "writefileatomicsync-filename-data-options": "writeFileAtomicSync(filename, data, [options])"
+      },
+      "headingKeywords": {}
+    },
+    {
+      "src": "packages/vue-components/node_modules/ws/README.md",
+      "headings": {
+        "ws-a-node-js-websocket-library": "ws: a Node.js WebSocket library",
+        "table-of-contents": "Table of Contents",
+        "protocol-support": "Protocol support",
+        "installing": "Installing",
+        "opt-in-for-performance": "Opt-in for performance",
+        "api-docs": "API docs",
+        "websocket-compression": "WebSocket compression",
+        "usage-examples": "Usage examples",
+        "sending-and-receiving-text-data": "Sending and receiving text data",
+        "sending-binary-data": "Sending binary data",
+        "simple-server": "Simple server",
+        "external-http-s-server": "External HTTP/S server",
+        "multiple-servers-sharing-a-single-http-s-server": "Multiple servers sharing a single HTTP/S server",
+        "client-authentication": "Client authentication",
+        "server-broadcast": "Server broadcast",
+        "round-trip-time": "Round-trip time",
+        "use-the-node-js-streams-api": "Use the Node.js streams API",
+        "other-examples": "Other examples",
+        "faq": "FAQ",
+        "how-to-get-the-ip-address-of-the-client": "How to get the IP address of the client?",
+        "how-to-detect-and-close-broken-connections": "How to detect and close broken connections?",
+        "how-to-connect-via-a-proxy": "How to connect via a proxy?",
+        "changelog": "Changelog",
+        "license": "License"
+      },
+      "headingKeywords": {}
+    },
+    {
+      "src": "packages/vue-components/node_modules/xml-name-validator/README.md",
+      "headings": {
+        "validate-xml-names-and-qualified-names": "Validate XML Names and Qualified Names",
+        "usage": "Usage"
+      },
+      "headingKeywords": {}
+    },
+    {
+      "src": "packages/vue-components/node_modules/yargs-parser/CHANGELOG.md",
+      "headings": {
+        "changelog": "Changelog",
+        "21-1-1-2022-08-04": "21.1.1 (2022-08-04)",
+        "bug-fixes": "Bug Fixes",
+        "21-1-0-2022-08-03": "21.1.0 (2022-08-03)",
+        "features": "Features",
+        "bug-fixes-2": "Bug Fixes",
+        "21-0-1-2022-02-27": "21.0.1 (2022-02-27)",
+        "bug-fixes-3": "Bug Fixes",
+        "21-0-0-2021-11-15": "21.0.0 (2021-11-15)",
+        "breaking-changes": "⚠ BREAKING CHANGES",
+        "bug-fixes-4": "Bug Fixes",
+        "code-refactoring": "Code Refactoring",
+        "20-2-9-2021-06-20": "20.2.9 (2021-06-20)",
+        "bug-fixes-5": "Bug Fixes",
+        "20-2-8-2021-06-20": "20.2.8 (2021-06-20)",
+        "bug-fixes-6": "Bug Fixes",
+        "20-2-7-2021-03-10": "20.2.7 (2021-03-10)",
+        "bug-fixes-7": "Bug Fixes",
+        "20-2-6-2021-02-22": "20.2.6 (2021-02-22)",
+        "bug-fixes-8": "Bug Fixes",
+        "20-2-5-2021-02-13": "20.2.5 (2021-02-13)",
+        "bug-fixes-9": "Bug Fixes",
+        "20-2-4-2020-11-09": "20.2.4 (2020-11-09)",
+        "bug-fixes-10": "Bug Fixes",
+        "20-2-3-2020-10-16": "20.2.3 (2020-10-16)",
+        "bug-fixes-11": "Bug Fixes",
+        "20-2-2-2020-10-14": "20.2.2 (2020-10-14)",
+        "bug-fixes-12": "Bug Fixes",
+        "20-2-1-2020-10-01": "20.2.1 (2020-10-01)",
+        "bug-fixes-13": "Bug Fixes",
+        "20-2-0-2020-09-21": "20.2.0 (2020-09-21)",
+        "features-2": "Features",
+        "bug-fixes-14": "Bug Fixes",
+        "20-1-0-2020-09-20": "20.1.0 (2020-09-20)",
+        "features-3": "Features",
+        "bug-fixes-15": "Bug Fixes",
+        "20-0-0-2020-09-09": "20.0.0 (2020-09-09)",
+        "breaking-changes-2": "⚠ BREAKING CHANGES",
+        "bug-fixes-16": "Bug Fixes",
+        "code-refactoring-2": "Code Refactoring",
+        "19-0-4-2020-08-27": "19.0.4 (2020-08-27)",
+        "bug-fixes-17": "Bug Fixes",
+        "19-0-3-2020-08-27": "19.0.3 (2020-08-27)",
+        "bug-fixes-18": "Bug Fixes",
+        "19-0-2-2020-08-27": "19.0.2 (2020-08-27)",
+        "bug-fixes-19": "Bug Fixes",
+        "19-0-1-2020-08-09": "19.0.1 (2020-08-09)",
+        "bug-fixes-20": "Bug Fixes",
+        "19-0-0-2020-08-09": "19.0.0 (2020-08-09)",
+        "breaking-changes-3": "⚠ BREAKING CHANGES",
+        "features-4": "Features",
+        "bug-fixes-21": "Bug Fixes",
+        "build-system": "Build System",
+        "code-refactoring-3": "Code Refactoring",
+        "18-1-3-2020-04-16": "18.1.3 (2020-04-16)",
+        "bug-fixes-22": "Bug Fixes",
+        "18-1-2-2020-03-26": "18.1.2 (2020-03-26)",
+        "bug-fixes-23": "Bug Fixes",
+        "18-1-1-2020-03-16": "18.1.1 (2020-03-16)",
+        "bug-fixes-24": "Bug Fixes",
+        "18-1-0-2020-03-07": "18.1.0 (2020-03-07)",
+        "features-5": "Features",
+        "18-0-0-2020-03-02": "18.0.0 (2020-03-02)",
+        "breaking-changes-4": "⚠ BREAKING CHANGES",
+        "features-6": "Features",
+        "17-1-0-2020-03-01": "17.1.0 (2020-03-01)",
+        "features-7": "Features",
+        "17-0-1-2020-02-29": "17.0.1 (2020-02-29)",
+        "bug-fixes-25": "Bug Fixes",
+        "17-0-0-2020-02-10": "17.0.0 (2020-02-10)",
+        "breaking-changes-5": "⚠ BREAKING CHANGES",
+        "features-8": "Features",
+        "bug-fixes-26": "Bug Fixes",
+        "16-1-0-2019-11-01": "16.1.0 (2019-11-01)",
+        "breaking-changes-6": "⚠ BREAKING CHANGES",
+        "features-9": "Features",
+        "reverts": "Reverts"
+      },
+      "headingKeywords": {}
+    },
+    {
+      "src": "packages/vue-components/node_modules/yargs-parser/README.md",
+      "headings": {
+        "yargs-parser": "yargs-parser",
+        "example": "Example",
+        "deno-example": "Deno Example",
+        "esm-example": "ESM Example",
+        "api": "API",
+        "parser-args-opts": "parser(args, opts={})",
+        "require-yargs-parser-detailed-args-opts": "require('yargs-parser').detailed(args, opts={})",
+        "configuration": "Configuration",
+        "short-option-groups": "short option groups",
+        "camel-case-expansion": "camel-case expansion",
+        "dot-notation": "dot-notation",
+        "parse-numbers": "parse numbers",
+        "parse-positional-numbers": "parse positional numbers",
+        "boolean-negation": "boolean negation",
+        "combine-arrays": "combine arrays",
+        "duplicate-arguments-array": "duplicate arguments array",
+        "flatten-duplicate-arrays": "flatten duplicate arrays",
+        "greedy-arrays": "greedy arrays",
+        "nargs-eats-options": "nargs eats options",
+        "negation-prefix": "negation prefix",
+        "populate": "populate --",
+        "set-placeholder-key": "set placeholder key",
+        "halt-at-non-option": "halt at non-option",
+        "strip-aliased": "strip aliased",
+        "strip-dashed": "strip dashed",
+        "unknown-options-as-args": "unknown options as args",
+        "supported-node-js-versions": "Supported Node.js Versions",
+        "special-thanks": "Special Thanks",
+        "license": "License"
+      },
+      "headingKeywords": {}
+    },
+    {
+      "src": "packages/vue-components/node_modules/yargs/README.md",
+      "headings": {
+        "yargs": " Yargs ",
+        "description": "Description",
+        "installation": "Installation",
+        "usage": "Usage",
+        "simple-example": "Simple Example",
+        "complex-example": "Complex Example",
+        "supported-platforms": "Supported Platforms",
+        "typescript": "TypeScript",
+        "deno": "Deno",
+        "esm": "ESM",
+        "usage-in-browser": "Usage in Browser",
+        "community": "Community",
+        "documentation": "Documentation",
+        "table-of-contents": "Table of Contents",
+        "supported-node-js-versions": "Supported Node.js Versions"
+      },
+      "headingKeywords": {}
+    }
+  ]
+}
